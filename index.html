@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>Motion Irresistível — +200 motions prontos por nicho por R$ 27</title>
+<meta name="description" content="Gere seus vídeos com nossos motions: mais de 200 motions prontos por nicho, com narração humanizada. Sem Claude, sem ChatGPT, sem Higgsfield, sem pagar nenhuma plataforma de IA. Pagamento único de R$ 27.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Anton&family=Fraunces:opsz,wght@9..144,900&family=Italiana&family=Bebas+Neue&family=Archivo:wdth,wght@62..125,700;62..125,800&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070708; --bg2:#0d0d10; --panel:#121216; --panel2:#17171d;
+  --line:rgba(255,255,255,.09); --glass:rgba(255,255,255,.055);
+  --txt:#f5f5f2; --mut:#a7a7ad; --mut2:#7c7c84;
+  --lime:#c6f13f; --lime-d:#9dc92a; --amber:#ffb224; --red:#ff6b5e;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Manrope,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;
+  padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+::selection{background:var(--lime);color:#101104}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.08;letter-spacing:-.02em}
+.mono{font-family:"JetBrains Mono",monospace}
+.lime{color:var(--lime)}
+section{padding:88px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);
+  border:1px solid rgba(198,241,63,.35);background:rgba(198,241,63,.07);padding:7px 14px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--lime);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;margin:20px 0 14px}
+.sub{color:var(--mut);font-size:clamp(16px,2vw,19px);max-width:720px}
+.center{text-align:center}.center .sub{margin:0 auto}
+
+/* ---------- HERO ---------- */
+.hero{padding:56px 0 0;text-align:center;background:
+  radial-gradient(900px 480px at 50% -120px,rgba(198,241,63,.13),transparent 65%),
+  radial-gradient(700px 420px at 85% 30%,rgba(255,178,36,.06),transparent 60%),var(--bg)}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:21px;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:10px}
+.logo .play{width:34px;height:34px;border-radius:11px;background:var(--lime);display:grid;place-items:center;box-shadow:0 8px 26px rgba(198,241,63,.35)}
+.logo .play svg{margin-left:2px}
+.logo small{display:block;font-family:"JetBrains Mono",monospace;font-weight:400;font-size:9.5px;letter-spacing:.28em;color:var(--mut2);text-transform:uppercase;text-align:left}
+.hero h1{font-size:clamp(34px,6.2vw,68px);font-weight:800;max-width:920px;margin:34px auto 20px}
+.hero h1 .hl{color:var(--lime);position:relative;white-space:nowrap}
+.hero .lead{color:var(--mut);font-size:clamp(16.5px,2.2vw,20px);max-width:760px;margin:0 auto}
+.hero .lead b{color:var(--txt)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:28px auto 0;max-width:820px}
+.chip{font-size:13.5px;font-weight:700;color:#e8e8e2;background:rgba(255,255,255,.07);border:1px solid var(--line);
+  padding:9px 16px;border-radius:999px}
+.chip b{color:var(--lime)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:#141503;
+  font-family:Sora,sans-serif;font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;
+  padding:19px 38px;border-radius:999px;box-shadow:0 14px 38px rgba(198,241,63,.28);transition:transform .15s,box-shadow .15s;min-height:56px}
+.cta:hover{transform:translateY(-2px);box-shadow:0 20px 46px rgba(198,241,63,.38)}
+.cta:active{transform:scale(.98)}
+.hero-price{margin-top:34px}
+.hero-price .from{color:var(--mut2);font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero-price .val{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(52px,8vw,78px);line-height:1;letter-spacing:-.03em}
+.hero-price .val sup{font-size:.42em;top:-.9em}
+.hero-price .note{color:var(--mut);font-size:14.5px;margin:8px 0 22px}
+.micro{color:var(--mut2);font-size:13px;margin-top:14px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.micro span{display:inline-flex;gap:6px;align-items:center}
+
+/* phones */
+.phones{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,34px);margin:58px auto 0;padding:0 8px}
+.phone{width:min(250px,30vw);aspect-ratio:9/16.5;border-radius:34px;padding:9px;flex:none;
+  background:linear-gradient(160deg,#2a2a31,#101014);border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 40px 80px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.18);position:relative}
+.phone.main{width:min(290px,36vw);z-index:2}
+.phone.left{transform:rotate(-6deg) translateY(26px)}
+.phone.right{transform:rotate(6deg) translateY(26px)}
+.screen{width:100%;height:100%;border-radius:27px;overflow:hidden;position:relative;background:#000}
+.screen img{width:100%;height:100%;object-fit:cover;animation:kenburns 9s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.14) translateY(-2%)}}
+.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),transparent 34%,transparent 52%,rgba(0,0,0,.82))}
+.notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:34%;height:20px;background:#000;border-radius:999px;z-index:4}
+.motion-txt{position:absolute;left:14px;right:14px;bottom:44px;z-index:3;text-align:center;background:rgba(9,10,11,.82);border:1px solid rgba(198,241,63,.4);border-radius:18px;padding:16px 14px}
+.motion-txt .tag{display:inline-block;background:var(--lime);color:#141503;font-weight:800;font-size:10.5px;letter-spacing:.08em;
+  padding:4px 9px;border-radius:6px;text-transform:uppercase;animation:pop 3.2s ease-in-out infinite}
+.motion-txt .big{font-family:"Bricolage Grotesque",Sora,sans-serif;font-weight:800;font-size:clamp(19px,3.4vw,27px);line-height:1.05;margin-top:8px;text-shadow:0 3px 18px rgba(0,0,0,.6)}
+.motion-txt .big em{font-style:normal;color:var(--lime)}
+.motion-txt .small{font-size:12.5px;color:#e6e6df;margin-top:5px;font-weight:600}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.timeline{position:absolute;left:14px;right:14px;bottom:18px;height:4px;border-radius:99px;background:rgba(255,255,255,.28);z-index:3;overflow:hidden}
+.timeline i{display:block;height:100%;width:100%;background:var(--lime);border-radius:99px;transform-origin:0 50%;animation:play 6s linear infinite}
+@keyframes play{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rec{position:absolute;top:38px;left:14px;z-index:3;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.14em;
+  background:rgba(0,0,0,.62);padding:4px 9px;border-radius:99px}
+.rec b{color:var(--red)}
+
+
+/* faixa "sem plataforma de IA" */
+.sem-strip{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:26px auto 0;max-width:920px}
+.sem{display:inline-flex;align-items:center;gap:8px;max-width:100%;text-align:center;font-weight:800;font-size:15px;background:rgba(255,107,94,.08);
+  border:1px solid rgba(255,107,94,.42);padding:11px 18px;border-radius:999px}
+.sem i{font-style:normal;color:var(--red);font-weight:900}
+.sem.wide{background:rgba(198,241,63,.1);border-color:rgba(198,241,63,.55);color:#eef7d2}
+.sem.wide i{color:var(--lime)}
+/* brilho varrendo a tela + texto flutuando nos celulares laterais */
+.screen::before{content:"";position:absolute;top:-25%;bottom:-25%;width:42%;left:0;z-index:2;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.15),transparent);
+  transform:translateX(-180%) skewX(-18deg);animation:shine 4.6s ease-in-out infinite}
+.phone.right .screen::before{animation-delay:1.6s}
+@keyframes shine{0%,55%{transform:translateX(-180%) skewX(-18deg)}88%,100%{transform:translateX(320%) skewX(-18deg)}}
+.phone.left .motion-txt,.phone.right .motion-txt{animation:floatTxt 3.6s ease-in-out infinite alternate}
+.phone.left .big{font-family:Italiana,serif;font-weight:400;letter-spacing:.04em;text-transform:uppercase}
+.phone.right .big{font-family:Fraunces,serif;font-weight:900}
+.motion-txt .tag{font-family:Archivo,Manrope,sans-serif;font-stretch:118%}
+.phone.right .motion-txt{animation-delay:1.2s}
+@keyframes floatTxt{from{transform:translateY(5px)}to{transform:translateY(-5px)}}
+/* ===== vídeo de apresentação (MP4 com narração) ===== */
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#050505}
+.sound-cta{position:absolute;left:14px;right:14px;bottom:52px;z-index:6;display:flex;align-items:center;gap:12px;
+  background:var(--lime);color:#141503;border:0;cursor:pointer;text-align:left;
+  padding:14px 16px;border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.55);
+  font-family:Sora,sans-serif;transition:transform .15s,opacity .3s}
+.sound-cta:active{transform:scale(.97)}
+.sound-cta .sc-play{flex:none;width:42px;height:42px;border-radius:50%;background:#141503;display:grid;place-items:center}
+.sound-cta b{display:block;font-size:16.5px;font-weight:800;line-height:1.15}
+.sound-cta small{display:block;font-family:Manrope,sans-serif;font-weight:700;font-size:12.5px;opacity:.75;margin-top:2px}
+.sound-cta.hide{opacity:0;pointer-events:none;transform:translateY(10px)}
+.vid-badge{position:absolute;top:38px;left:14px;z-index:6;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.14em;
+  background:rgba(0,0,0,.62);padding:5px 10px;border-radius:99px}
+.vid-badge b{color:var(--lime)}
+.present-cap{max-width:660px;margin:24px auto 0;color:var(--mut);font-size:14.5px}
+.present-cap b{color:var(--txt)}
+/* cartão flutuante da demonstração por nicho */
+.float-card{position:absolute;top:70px;right:14px;z-index:3;display:flex;align-items:center;gap:10px;
+  background:rgba(10,10,12,.74);border:1px solid rgba(255,255,255,.16);border-radius:14px;
+  padding:10px 14px;font-weight:800;font-size:13px;line-height:1.25;text-align:left}
+.float-card small{display:block;font-weight:600;color:var(--mut);font-size:11px;margin-top:1px}
+.dotg{flex:none;width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px rgba(198,241,63,.9)}
+/* demonstração por nicho também em movimento (só transform/opacity) */
+.demo-anim img{animation:sceneZoom 9s ease-in-out infinite alternate;will-change:transform}
+.demo-anim .tag{opacity:0;animation:tagIn .55s .15s cubic-bezier(.2,1.6,.4,1) forwards}
+.demo-anim .big,.demo-anim .small{opacity:0;animation:lineIn .6s .4s cubic-bezier(.16,1,.3,1) forwards}
+.demo-anim .small{animation-delay:.62s}
+.demo-anim .float-card{opacity:0;animation:cardIn .6s .95s cubic-bezier(.2,1.45,.4,1) forwards}
+@keyframes sceneZoom{from{transform:scale(1.15) translateY(1.5%)}to{transform:scale(1.03) translateY(-1%)}}
+@keyframes tagIn{from{opacity:0;transform:scale(.6) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes lineIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cardIn{from{opacity:0;transform:translateY(-16px) scale(.85)}to{opacity:1;transform:translateY(0) scale(1)}}
+/* fora da tela, nada anima nem decodifica à toa */
+.paused,.paused *{animation-play-state:paused!important}
+
+/* marquee */
+.marquee{margin-top:64px;border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:15px 0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq 30s linear infinite}
+.mq-track span{font-family:Sora,sans-serif;font-weight:700;font-size:15px;color:#d9d9d2;padding:0 22px;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq-track span::after{content:"▶";color:var(--lime);font-size:10px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- DOR ---------- */
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.pain{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.pain .q{font-family:Sora,sans-serif;font-weight:700;font-size:19px;line-height:1.3}
+.pain .q::before{content:"“";color:var(--lime)}
+.pain .q::after{content:"”";color:var(--lime)}
+.pain p{color:var(--mut);margin-top:10px;font-size:15.5px}
+.pain p b{color:var(--txt)}
+.turn{margin-top:26px;background:linear-gradient(135deg,rgba(198,241,63,.12),rgba(198,241,63,.03));
+  border:1px solid rgba(198,241,63,.4);border-radius:var(--r);padding:30px;text-align:center}
+.turn h3{font-size:clamp(21px,3vw,28px);font-weight:800}
+.turn p{color:var(--mut);max-width:700px;margin:10px auto 0}
+
+/* ---------- DEMO ---------- */
+.demo-sec{background:var(--bg2);border-block:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:38px 0 40px}
+.tab{font-family:Manrope,sans-serif;font-weight:800;font-size:14.5px;color:var(--mut);background:var(--glass);
+  border:1px solid var(--line);padding:12px 20px;border-radius:999px;cursor:pointer;min-height:46px;transition:all .15s}
+.tab:hover{color:var(--txt);border-color:rgba(255,255,255,.3)}
+.tab.on{background:var(--lime);color:#141503;border-color:var(--lime)}
+.demo{display:grid;grid-template-columns:300px 1fr;gap:clamp(28px,5vw,64px);align-items:center;max-width:920px;margin:0 auto}
+.demo .phone{width:300px;max-width:78vw;margin:0 auto}
+.demo-info h3{font-size:clamp(24px,3.4vw,34px);font-weight:800}
+.demo-info>p{color:var(--mut);margin:12px 0 22px;font-size:16.5px}
+.spec{display:grid;gap:12px}
+.spec div{display:flex;gap:13px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.spec .ic{flex:none;width:36px;height:36px;border-radius:11px;background:rgba(198,241,63,.13);display:grid;place-items:center;color:var(--lime)}
+.spec b{display:block;font-size:15px}
+.spec span{color:var(--mut);font-size:14px}
+.promptbox{margin-top:14px;background:#0a0a0c;border:1px dashed rgba(198,241,63,.45);border-radius:16px;padding:16px 18px}
+.promptbox .lbl{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.16em;color:var(--lime);text-transform:uppercase}
+.promptbox p{font-family:"JetBrains Mono",monospace;font-size:13px;color:#d8d8d0;margin-top:7px;line-height:1.6}
+.fadein{animation:fadein .45s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- RECEBE ---------- */
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:border-color .2s,transform .2s}
+.item:hover{border-color:rgba(198,241,63,.45);transform:translateY(-3px)}
+.item .num{font-family:"JetBrains Mono",monospace;color:var(--lime);font-size:12px;letter-spacing:.14em}
+.item h3{font-size:19px;font-weight:800;margin:12px 0 9px}
+.item p{color:var(--mut);font-size:15px}
+.item p b{color:var(--txt)}
+.item.hero-item{grid-column:span 3;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+  background:linear-gradient(120deg,#191a12,#121216 60%);border-color:rgba(198,241,63,.35)}
+.item.hero-item h3{font-size:clamp(23px,3vw,31px)}
+.bigcount{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(64px,9vw,104px);line-height:.95;color:var(--lime);letter-spacing:-.03em;text-align:center}
+.bigcount small{display:block;font-size:13px;font-family:"JetBrains Mono",monospace;font-weight:400;letter-spacing:.2em;color:var(--mut);text-transform:uppercase;margin-top:8px}
+
+/* nichos */
+.niches{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:42px}
+.niche{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center;font-weight:800;font-size:15px}
+.niche span{display:block;font-weight:600;color:var(--mut2);font-size:12.5px;margin-top:4px}
+.niche .dot{width:9px;height:9px;border-radius:50%;background:var(--lime);margin:0 auto 12px;box-shadow:0 0 14px rgba(198,241,63,.8)}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;counter-reset:st}
+.step{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:30px 24px 26px}
+.step::before{counter-increment:st;content:"0" counter(st);font-family:Sora,sans-serif;font-weight:800;font-size:40px;color:transparent;
+  -webkit-text-stroke:1.5px rgba(198,241,63,.65);display:block;margin-bottom:14px}
+.step h3{font-size:17.5px;font-weight:800;margin-bottom:8px}
+.step p{color:var(--mut);font-size:14.5px}
+
+/* comparação */
+.vs{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:16px;margin-top:46px;align-items:stretch}
+.vs-col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.vs-col.win{background:linear-gradient(170deg,rgba(198,241,63,.14),rgba(198,241,63,.03));border-color:rgba(198,241,63,.55)}
+.vs-col h3{font-size:18px;font-weight:800;margin-bottom:18px}
+.vs-col ul{list-style:none;display:grid;gap:12px;font-size:15px;color:var(--mut)}
+.vs-col li{display:flex;gap:10px;align-items:flex-start}
+.vs-col li b{color:var(--txt)}
+.x{color:var(--red);font-weight:800;flex:none}.ok{color:var(--lime);font-weight:800;flex:none}
+.vs-price{font-family:Sora,sans-serif;font-weight:800;font-size:40px;margin-top:20px}
+.vs-price small{font-size:14px;color:var(--mut);font-weight:600;display:block;font-family:Manrope,sans-serif}
+
+/* oferta */
+.offer-sec{background:radial-gradient(800px 440px at 50% 0,rgba(198,241,63,.1),transparent 65%),var(--bg2);border-block:1px solid var(--line)}
+.offer{max-width:640px;margin:44px auto 0;background:linear-gradient(175deg,#1a1b14,#101013 55%);
+  border:1px solid rgba(198,241,63,.5);border-radius:30px;padding:clamp(30px,5vw,48px);text-align:center;
+  box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.offer .tagline{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime)}
+.offer h3{font-size:clamp(26px,4vw,36px);font-weight:800;margin:14px 0 6px}
+.offer .val{font-family:Sora,sans-serif;font-weight:800;font-size:clamp(64px,11vw,92px);line-height:1;letter-spacing:-.03em;margin:16px 0 4px}
+.offer .val sup{font-size:.4em;top:-1em}
+.offer .once{color:var(--mut);font-weight:700}
+.offer ul{list-style:none;text-align:left;display:grid;gap:13px;margin:30px 0;font-size:15.5px}
+.offer li{display:flex;gap:12px;align-items:flex-start;color:#e4e4dc}
+.offer li .ok{margin-top:1px}
+.offer .cta{width:100%;font-size:18px;padding:21px 20px}
+.offer .micro{margin-top:16px}
+
+/* garantia + quem */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.card h3{font-size:21px;font-weight:800;margin-bottom:18px}
+.card ul{list-style:none;display:grid;gap:13px;color:var(--mut);font-size:15.5px}
+.card li{display:flex;gap:11px;align-items:flex-start}
+.card li b{color:var(--txt)}
+.guarantee{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,48px);align-items:center;max-width:880px;margin:0 auto}
+.seal{width:168px;height:168px;border-radius:50%;border:2px solid rgba(198,241,63,.55);display:grid;place-items:center;text-align:center;
+  background:radial-gradient(circle at 50% 35%,rgba(198,241,63,.16),transparent 70%);position:relative;flex:none}
+.seal::after{content:"";position:absolute;inset:9px;border-radius:50%;border:1px dashed rgba(198,241,63,.4)}
+.seal b{font-family:Sora,sans-serif;font-size:58px;font-weight:800;line-height:1;display:block}
+.seal span{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.2em;color:var(--lime);text-transform:uppercase}
+
+
+/* autor */
+.author{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:clamp(30px,5vw,64px);align-items:center;
+  background:linear-gradient(140deg,#171812,#101013 58%);border:1px solid rgba(198,241,63,.34);
+  border-radius:32px;padding:clamp(26px,4.5vw,52px);box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.author-photo{position:relative}
+.author-photo picture{display:block}
+.author-photo img{width:100%;height:auto;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 18%;border-radius:26px;
+  background:#23262e;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.author-photo::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(198,241,63,.45);
+  border-radius:26px;z-index:-1}
+.author-badge{position:absolute;left:16px;bottom:16px;background:rgba(8,9,7,.86);border:1px solid rgba(198,241,63,.5);
+  color:#eef7d2;font-family:Archivo,Manrope,sans-serif;font-weight:800;font-size:13px;letter-spacing:.04em;
+  padding:9px 15px;border-radius:999px}
+.author h2{margin:18px 0 8px;font-family:"Bricolage Grotesque",Sora,sans-serif}
+.author-role{font-family:Archivo,Manrope,sans-serif;font-stretch:112%;font-weight:800;color:var(--lime);
+  font-size:clamp(15px,2vw,18px);line-height:1.35}
+.author blockquote{font-family:Fraunces,Georgia,serif;font-weight:900;font-size:clamp(23px,3.4vw,34px);
+  line-height:1.28;margin:26px 0 6px;color:var(--txt)}
+.author blockquote .q{color:var(--lime)}
+.author blockquote em{font-style:normal;color:var(--lime)}
+.author .sig{color:var(--mut);font-size:15.5px;margin-top:16px;max-width:560px}
+.author-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+@media(max-width:820px){.author{grid-template-columns:1fr}.author-photo{max-width:420px;margin:0 auto;width:100%}}
+
+/* faq */
+.faq{max-width:780px;margin:42px auto 0;display:grid;gap:12px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:20px 24px;font-weight:800;font-size:16px;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary .plus{flex:none;width:30px;height:30px;border-radius:9px;background:rgba(198,241,63,.14);color:var(--lime);
+  display:grid;place-items:center;font-size:19px;transition:transform .2s}
+details[open] summary .plus{transform:rotate(45deg)}
+details p{padding:0 24px 22px;color:var(--mut);font-size:15.5px}
+details p b{color:var(--txt)}
+
+/* final */
+.final{text-align:center;background:radial-gradient(760px 400px at 50% 110%,rgba(198,241,63,.14),transparent 65%)}
+.final h2{max-width:780px;margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:36px 0 10px;text-align:center;color:var(--mut2);font-size:13px}
+footer p{max-width:680px;margin:8px auto 0}
+
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(10,10,12,.95);
+  border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s ease;
+  padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.sticky.show{transform:none}
+.sticky-in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.sticky .p{font-family:Sora,sans-serif;font-weight:800;font-size:24px;line-height:1.05}
+.sticky .p small{display:block;font-family:Manrope,sans-serif;font-weight:700;font-size:11.5px;color:var(--mut)}
+.sticky .cta{padding:15px 26px;font-size:15px;min-height:52px;white-space:nowrap}
+
+.toast{position:fixed;left:50%;bottom:calc(110px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,20px);background:#1d1d22;border:1px solid rgba(198,241,63,.5);color:var(--txt);
+  padding:15px 22px;border-radius:16px;font-weight:700;font-size:14.5px;z-index:60;opacity:0;pointer-events:none;
+  transition:all .3s;max-width:90vw;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.5)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:900px){
+  .stack{grid-template-columns:1fr 1fr}.item.hero-item{grid-column:span 2;grid-template-columns:1fr}
+  .niches{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:1fr 1fr}
+  .vs{grid-template-columns:1fr}.demo{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  section{padding:64px 0}
+  .pain-grid,.two,.stack{grid-template-columns:1fr}
+  .item.hero-item{grid-column:span 1}
+  .niches{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .phone.left,.phone.right{display:none}
+  .phone.main{width:min(300px,80vw)}
+  .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .sticky .cta{padding:15px 18px;font-size:14px}
+  .hero h1 .hl{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ HERO ══════════ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="logo">
+      <span class="play"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M1 1.5v13l12-6.5z" fill="#141503"/></svg></span>
+      <span>Motion Irresistível<small>by Perfil Irresistível</small></span>
+    </div>
+
+    <h1>Gere seus vídeos com os nossos <span class="hl">Motions</span></h1>
+    <div class="sem-strip" aria-label="Sem Claude, sem ChatGPT, sem Higgsfield, sem precisar pagar nenhuma plataforma de IA">
+      <span class="sem"><i>✕</i> Sem Claude</span>
+      <span class="sem"><i>✕</i> Sem ChatGPT</span>
+      <span class="sem"><i>✕</i> Sem Higgsfield</span>
+      <span class="sem wide"><i>✓</i> Sem precisar pagar nenhuma plataforma de IA</span>
+    </div>
+    <p class="lead" style="margin-top:26px">Mais de <b>200 motions prontos</b>, verticais e horizontais, organizados <b>por nicho</b> e com <b>narração humanizada</b>. Você escolhe o motion, troca a marca e o texto, gera seu vídeo e publica — sem After Effects e sem saber programar.</p>
+
+    <div class="chips">
+      <span class="chip"><b>+200</b> motions</span>
+      <span class="chip">Vertical <b>9:16</b> + Horizontal <b>16:9</b></span>
+      <span class="chip">Narração <b>humanizada incluída</b></span>
+      <span class="chip"><b>Zero</b> plataforma de IA paga</span>
+      <span class="chip"><b>10 nichos</b> prontos</span>
+    </div>
+
+    <div class="hero-price">
+      <div class="from">Biblioteca completa · pagamento único</div>
+      <div class="val"><sup>R$</sup>27<sup>,00</sup></div>
+      <p class="note">Sem mensalidade · Acesso imediato · 7 dias de garantia</p>
+      <a class="cta buy" href="#oferta">QUERO OS +200 MOTIONS →</a>
+      <div class="micro">
+        <span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span>
+      </div>
+    </div>
+
+    <div class="phones">
+      <div class="phone left" aria-hidden="true"><div class="screen">
+        <img data-asset="nail.webp" alt="" decoding="async">
+        <div class="notch"></div><div class="rec"><b>●</b> 9:16 · NAIL DESIGN</div>
+        <div class="motion-txt"><span class="tag">Agenda aberta</span>
+          <div class="big">Unha de gel<br>que <em>dura 21 dias</em></div>
+          <div class="small">Chama no WhatsApp e garante seu horário</div></div>
+        <div class="timeline"><i></i></div>
+      </div></div>
+
+      <div class="phone main"><div class="screen player">
+        <video class="hero-video" id="heroVideo" data-asset="motion-apresentacao.mp4"
+               data-poster="motion-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Vídeo de apresentação do Motion Irresistível, com narração em português do Brasil: um motion de hamburgueria em foto real cinematográfica, sem Claude, sem ChatGPT, sem Higgsfield e sem pagar plataforma de IA, fechando com mais de 200 motions prontos por nicho por R$ 27."></video>
+        <div class="notch"></div>
+        <div class="vid-badge"><b>▶</b> APRESENTAÇÃO · 0:46</div>
+        <button class="sound-cta" id="soundCta" type="button" aria-label="Assistir ao vídeo de apresentação com narração em português">
+          <span class="sc-play"><svg width="15" height="17" viewBox="0 0 14 16"><path d="M1 1.5v13l12-6.5z" fill="#c6f13f"/></svg></span>
+          <span><b>Assistir com narração</b><small>português do Brasil · voz natural</small></span>
+        </button>
+      </div></div>
+
+      <div class="phone right" aria-hidden="true"><div class="screen">
+        <img data-asset="pizza.webp" alt="" decoding="async">
+        <div class="notch"></div><div class="rec"><b>●</b> 9:16 · PIZZARIA</div>
+        <div class="motion-txt"><span class="tag">Forno a lenha</span>
+          <div class="big">Pizza saindo<br><em>do forno agora</em></div>
+          <div class="small">Delivery aberto até às 23h</div></div>
+        <div class="timeline"><i></i></div>
+      </div></div>
+    </div>
+    <p class="present-cap"><b>▶ Vídeo de apresentação com narração</b> — toque em “Assistir com narração” e ouça: é assim que um motion da biblioteca apresenta o produto, a oferta e a chamada pra ação.</p>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+</header>
+
+<!-- ══════════ DOR ══════════ -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>Você já passou por isso?</span>
+      <h2>O problema nunca foi falta de ideia.<br>Foi <span class="lime">falta de motion pronto.</span></h2>
+      <p class="sub">Quem vende no Instagram sabe: vídeo parado não para o dedo de ninguém. Mas produzir motion do zero trava quase todo mundo.</p>
+    </div>
+
+    <div class="pain-grid">
+      <div class="pain"><div class="q">Paguei plataforma de IA pra gerar vídeo e veio um motion genérico, feio, igual ao de todo mundo.</div>
+        <p>Plataforma genérica gera vídeo genérico — e ainda cobra mensalidade. <b>Você precisa de motion estruturado por nicho</b>, com cena, texto, ritmo e narração já pensados.</p></div>
+      <div class="pain"><div class="q">Não sei programar, não uso After Effects e não vou pagar um editor pra cada vídeo.</div>
+        <p>Motion profissional não pode depender de software caro, de código nem de assinatura de IA. <b>Você escolhe o motion, troca a marca e gera seu vídeo.</b></p></div>
+      <div class="pain"><div class="q">Atendo cliente local e perco horas pensando no que postar pra hamburgueria, salão, pizzaria…</div>
+        <p>Com a biblioteca por nicho, <b>o motion do seu cliente já está pronto</b> — é escolher, adaptar e entregar.</p></div>
+      <div class="pain"><div class="q">Meu vídeo até fica bonito, mas sem narração ninguém entende a oferta.</div>
+        <p>Todo motion já vem com <b>narração humanizada</b>: ele explica, vende e chama pra ação enquanto a imagem prende o olho.</p></div>
+    </div>
+
+    <div class="turn">
+      <h3>É exatamente pra quem ficou de fora que o <span class="lime">Motion Irresistível</span> foi feito.</h3>
+      <p>Não é uma pasta de referências pra programador. É uma biblioteca de motions prontos pro dono do negócio, pro social media e pro iniciante — <b>sem Claude, sem ChatGPT, sem Higgsfield</b> e com o caminho mastigado da escolha até a publicação.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ DEMO ══════════ -->
+<section class="demo-sec">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>Veja funcionando</span>
+      <h2>Escolha o nicho.<br>O motion já vem <span class="lime">pensado pra ele.</span></h2>
+      <p class="sub">Toque em um nicho e veja o <b style="color:var(--txt)">vídeo de motion</b> dele rodando — produto apresentado cena a cena, com narração humanizada e chamada pra ação. Toque em “Assistir com narração” pra ouvir.</p>
+    </div>
+
+    <div class="tabs" id="tabs" role="tablist"></div>
+
+    <div class="demo">
+      <div class="phone"><div class="screen player" id="demoScreen">
+        <video class="hero-video" id="demoVideo" data-asset="motion-burger.mp4"
+               data-poster="motion-burger-poster.jpg" muted loop playsinline preload="none"
+               aria-label="Vídeo de motion de hamburgueria em vídeo real: carne na grelha com chama, brasa e fumaça, queijo derretendo e o burger herói, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp."></video>
+        <div class="notch"></div>
+        <div class="vid-badge" id="demoRec"><b>▶</b> MOTION · HAMBURGUERIA · 0:40</div>
+        <button class="sound-cta" id="demoSoundCta" type="button" aria-label="Assistir ao motion deste nicho com narração em português">
+          <span class="sc-play"><svg width="15" height="17" viewBox="0 0 14 16"><path d="M1 1.5v13l12-6.5z" fill="#c6f13f"/></svg></span>
+          <span><b>Assistir com narração</b><small>vídeo de motion deste nicho · voz natural</small></span>
+        </button>
+      </div></div>
+
+      <div class="demo-info" id="demoInfo">
+        <h3 id="demoTitle">Hamburgueria que dá fome em 3 segundos</h3>
+        <p id="demoDesc">Motions de oferta, combo do dia, delivery e lançamento — com imagem real do produto, texto grande que para o dedo e chamada direta pro pedido.</p>
+        <div class="spec">
+          <div><span class="ic">▶</span><div><b id="spec1t">Vertical e horizontal</b><span id="spec1">9:16 pra Reels, Stories e anúncio · 16:9 pra YouTube e tela da loja.</span></div></div>
+          <div><span class="ic">🎙</span><div><b>Narração humanizada incluída</b><span id="spec2">A voz já vem no motion: natural, vendedora e no ritmo do vídeo.</span></div></div>
+          <div><span class="ic">✎</span><div><b>Você só troca marca e texto</b><span id="spec3">Nome, preço, WhatsApp e cores — o resto da estrutura já está pronta.</span></div></div>
+        </div>
+        <div class="promptbox">
+          <div class="lbl">Narração que já vem no motion</div>
+          <p id="demoScript">Narração natural em português apresentando o produto cena a cena — gancho, desejo, oferta e chamada pra pedir pelo WhatsApp, já sincronizada com o vídeo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ O QUE RECEBE ══════════ -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>O que você recebe</span>
+      <h2>Não é só uma pasta de vídeos.<br>É o <span class="lime">sistema completo</span> pra gerar.</h2>
+    </div>
+
+    <div class="stack">
+      <div class="item hero-item">
+        <div>
+          <span class="num">01 · A BIBLIOTECA</span>
+          <h3>Motions verticais e horizontais, organizados por nicho</h3>
+          <p>Nada de caçar arquivo em pasta bagunçada. Você entra na <b>área de membros</b>, escolhe o nicho, vê o motion rodando, personaliza com a sua marca e gera o seu vídeo. <b>9:16</b> pra Reels, Stories e anúncios. <b>16:9</b> pra VSL, YouTube e apresentação.</p>
+        </div>
+        <div class="bigcount">+200<small>motions prontos</small></div>
+      </div>
+
+      <div class="item"><span class="num">02</span>
+        <h3>Personalize com a sua marca</h3>
+        <p>Troque <b>nome, oferta, preço, cores e WhatsApp</b> direto no motion. Personalizou, gerou o seu vídeo — sem abrir nenhuma plataforma de IA.</p></div>
+
+      <div class="item"><span class="num">03</span>
+        <h3>Narração humanizada em todos</h3>
+        <p>Todo motion já vem com <b>voz natural e vendedora</b>. Seu motion não fica mudo: ele explica a oferta e chama pra ação.</p></div>
+
+      <div class="item"><span class="num">04</span>
+        <h3>Tutorial passo a passo</h3>
+        <p>Dentro da área de membros, o caminho completo pra <b>personalizar, gerar e baixar</b> seu vídeo — mesmo que você nunca tenha feito um.</p></div>
+
+      <div class="item"><span class="num">05</span>
+        <h3>Área de membros premium</h3>
+        <p>Preto e grafite, caixas em vidro, busca por nicho e formato. <b>Acha o motion certo em segundos</b>, no celular ou no PC.</p></div>
+
+      <div class="item"><span class="num">06</span>
+        <h3>Feito pra vender, não pra enfeitar</h3>
+        <p>Cada motion nasce com <b>gancho, oferta e CTA</b>: parar o dedo, dar vontade e levar pro WhatsApp, pro checkout ou pra loja.</p></div>
+
+      <div class="item"><span class="num">07</span>
+        <h3>Use no seu negócio ou nos clientes</h3>
+        <p>Poste na sua loja, rode anúncio ou <b>entregue motion pros seus clientes</b> como social media — sem depender de editor.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ NICHOS ══════════ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>10 nichos prontos</span>
+      <h2>Seu nicho já está <span class="lime">dentro da biblioteca</span></h2>
+      <p class="sub">Os nichos que mais vendem no Instagram brasileiro — com motion pensado pra dor, pra oferta e pro jeito que esse cliente compra.</p>
+    </div>
+    <div class="niches" id="niches"></div>
+  </div>
+</section>
+
+<!-- ══════════ COMO FUNCIONA ══════════ -->
+<section class="demo-sec">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>Como funciona</span>
+      <h2>Do clique ao vídeo publicado<br>em <span class="lime">4 passos simples</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Escolha o motion</h3><p>Entre na área de membros, filtre pelo seu nicho e pelo formato — vertical ou horizontal — e veja o motion rodando.</p></div>
+      <div class="step"><h3>Personalize</h3><p>Troque marca, texto, oferta e WhatsApp. Narração, ritmo e CTA já vêm estruturados no motion.</p></div>
+      <div class="step"><h3>Confira o resultado</h3><p>Veja o motion rodando com a narração humanizada e ajuste o que quiser antes de gerar o vídeo final.</p></div>
+      <div class="step"><h3>Gere e publique</h3><p>Gere seu vídeo com o motion escolhido, baixe e poste no Reels, nos Stories ou no anúncio. Sem pagar plataforma de IA.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COMPARAÇÃO ══════════ -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>Faça a conta</span>
+      <h2>Um motion avulso custa mais<br>que a <span class="lime">biblioteca inteira</span></h2>
+    </div>
+    <div class="vs">
+      <div class="vs-col">
+        <h3>Contratar motion avulso</h3>
+        <ul>
+          <li><span class="x">✕</span>Você paga por <b>cada vídeo</b>, toda vez</li>
+          <li><span class="x">✕</span>Espera o prazo do editor pra postar</li>
+          <li><span class="x">✕</span>Pediu ajuste? Nova espera, novo custo</li>
+          <li><span class="x">✕</span>Sem narração, o preço sobe ainda mais</li>
+        </ul>
+      </div>
+      <div class="vs-col">
+        <h3>Aprender do zero</h3>
+        <ul>
+          <li><span class="x">✕</span>Semanas aprendendo software de edição</li>
+          <li><span class="x">✕</span>Plataforma de IA paga gera vídeo genérico</li>
+          <li><span class="x">✕</span>Você trava na página em branco toda vez</li>
+          <li><span class="x">✕</span>Resultado amador que não para o dedo</li>
+        </ul>
+      </div>
+      <div class="vs-col win">
+        <h3>Motion Irresistível</h3>
+        <ul>
+          <li><span class="ok">✓</span><b>+200 motions</b> prontos por nicho</li>
+          <li><span class="ok">✓</span>Narração humanizada em <b>todos</b></li>
+          <li><span class="ok">✓</span>Vertical e horizontal, pra qualquer tela</li>
+          <li><span class="ok">✓</span><b>Sem Claude, ChatGPT ou Higgsfield</b></li>
+          <li><span class="ok">✓</span>Usa quantas vezes quiser, sem mensalidade</li>
+        </ul>
+        <div class="vs-price">R$ 27<small>pagamento único · menos de R$ 0,14 por motion</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ OFERTA ══════════ -->
+<section class="offer-sec" id="oferta">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>A oferta</span>
+      <h2>Tudo isso por <span class="lime">menos que uma pizza</span></h2>
+      <p class="sub">Pagamento único. Sem mensalidade, sem pegadinha, sem precisar saber programar.</p>
+    </div>
+
+    <div class="offer">
+      <div class="tagline">Motion Irresistível · Acesso completo</div>
+      <h3>+200 motions prontos<br>por nicho, com narração humanizada</h3>
+      <div class="val"><sup>R$</sup>27<sup>,00</sup></div>
+      <div class="once">pagamento único · acesso imediato</div>
+      <ul>
+        <li><span class="ok">✓</span><span><b>+200 motions</b> verticais (9:16) e horizontais (16:9)</span></li>
+        <li><span class="ok">✓</span><span><b>10 nichos prontos:</b> hamburgueria, pizzaria, salão, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores</span></li>
+        <li><span class="ok">✓</span><span><b>Personalização com a sua marca:</b> nome, oferta, cores e WhatsApp</span></li>
+        <li><span class="ok">✓</span><span><b>Narração humanizada</b> incluída em todos os motions</span></li>
+        <li><span class="ok">✓</span><span><b>Sem precisar pagar</b> nenhuma plataforma de IA — sem Claude, sem ChatGPT, sem Higgsfield</span></li>
+        <li><span class="ok">✓</span><span><b>Área de membros</b> organizada por nicho e formato</span></li>
+        <li><span class="ok">✓</span><span><b>7 dias de garantia</b> incondicional</span></li>
+      </ul>
+      <a class="cta buy" href="#oferta">QUERO ACESSO AGORA POR R$ 27 →</a>
+      <div class="micro"><span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ GARANTIA ══════════ -->
+<section>
+  <div class="wrap">
+    <div class="guarantee">
+      <div class="seal"><div><b>7</b><span>dias de garantia</span></div></div>
+      <div>
+        <h2 style="margin-top:0">Entre, veja tudo.<br>Se não for pra você, <span class="lime">devolvemos seu dinheiro.</span></h2>
+        <p class="sub">Você tem 7 dias a partir da compra pra entrar na área de membros, assistir aos motions e gerar seus primeiros vídeos. Se não fizer sentido pro seu momento, é só pedir o reembolso dentro do prazo — <b style="color:var(--txt)">100% do valor, sem burocracia</b>.</p>
+        <p style="margin-top:26px"><a class="cta buy" href="#oferta">TESTAR SEM RISCO →</a></p>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <h3><span class="lime">É pra você que…</span></h3>
+        <ul>
+          <li><span class="ok">✓</span><span>Tem <b>negócio local</b> e precisa de vídeo que vende toda semana</span></li>
+          <li><span class="ok">✓</span><span>É <b>social media</b> e quer entregar motion pros clientes sem editor</span></li>
+          <li><span class="ok">✓</span><span>Vende <b>produto digital</b> e precisa de VSL e criativo com narração</span></li>
+          <li><span class="ok">✓</span><span>Quer <b>vídeo profissional</b> sem pagar assinatura de plataforma de IA</span></li>
+          <li><span class="ok">✓</span><span>Cria <b>Reels e conteúdo</b> e quer parar o dedo de quem assiste</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pra comprar sabendo o que leva</h3>
+        <ul>
+          <li><span class="ok">✓</span><span>Você <b>não precisa contratar</b> Claude, ChatGPT, Higgsfield nem nenhuma plataforma de IA</span></li>
+          <li><span class="x">✕</span><span>Não é curso de <b>After Effects</b> nem projeto editável de editor</span></li>
+          <li><span class="x">✕</span><span>Não prometemos <b>renda nem vendas</b> — entregamos a ferramenta pronta</span></li>
+          <li><span class="x">✕</span><span>Os motions são <b>pra você adaptar</b> com sua marca, não pra revender a biblioteca</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════ AUTOR ══════════ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="author">
+      <div class="author-photo">
+        <img data-asset="ramon-bomfim.jpg" width="960" height="960" alt="Ramon Bomfim, especialista em desenvolvimento de sites e edição de vídeos com IA, sentado à mesa com um notebook" loading="eager" fetchpriority="high" decoding="sync">
+        <span class="author-badge">@perfilirresistivel</span>
+      </div>
+      <div>
+        <span class="eyebrow"><i></i>Quem criou o Motion Irresistível</span>
+        <h2>Ramon Bomfim</h2>
+        <p class="author-role">Especialista em desenvolvimento de sites<br>e edição de vídeos com IA</p>
+        <blockquote><span class="q">“</span>Desenvolvo meus criativos de anúncio com <em>Motions</em> e me traz resultados incríveis, inclusive <em>premiações</em>.<span class="q">”</span></blockquote>
+        <p class="sig">É esse mesmo padrão de motion — cena desenhada, foto real, narração e chamada pra ação — que você recebe pronto na biblioteca, organizado por nicho pra adaptar com a sua marca.</p>
+        <div class="author-chips">
+          <span class="chip">Sites com <b>IA</b></span>
+          <span class="chip">Edição de vídeos com <b>IA</b></span>
+          <span class="chip">Criativos em <b>motion</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section class="demo-sec">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><i></i>Perguntas frequentes</span>
+      <h2>Ficou alguma <span class="lime">dúvida?</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>O que eu recebo por R$ 27?<span class="plus">+</span></summary>
+        <p>Acesso à área de membros do Motion Irresistível com <b>mais de 200 motions verticais e horizontais</b>, organizados em 10 nichos, cada um com <b>narração humanizada</b> e personalização com a sua marca, mais o tutorial passo a passo. Pagamento único, sem mensalidade.</p></details>
+      <details><summary>Preciso saber programar ou usar After Effects?<span class="plus">+</span></summary>
+        <p>Não. Essa é exatamente a proposta: você <b>escolhe o motion pronto</b>, troca a marca, o texto e a oferta, e gera seu vídeo seguindo o tutorial. Sem código, sem software de edição profissional e sem plataforma de IA.</p></details>
+      <details><summary>Como funciona a narração?<span class="plus">+</span></summary>
+        <p>Todos os motions já vêm com <b>narração humanizada</b> — voz natural, no ritmo do vídeo, explicando a oferta e chamando pra ação. Você não precisa gravar sua voz nem contratar locutor.</p></details>
+      <details><summary>Quais nichos estão dentro?<span class="plus">+</span></summary>
+        <p><b>Hamburgueria, pizzaria, salão de beleza, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores/Reels</b> — nos formatos vertical 9:16 e horizontal 16:9.</p></details>
+      <details><summary>Posso usar pros meus clientes?<span class="plus">+</span></summary>
+        <p>Sim. Você pode gerar motions adaptados com a marca dos seus clientes e entregar como parte do seu serviço. O que não pode é <b>revender ou redistribuir a biblioteca</b> de motions.</p></details>
+      <details><summary>Preciso pagar alguma plataforma de IA?<span class="plus">+</span></summary>
+        <p>Não. <b>Sem Claude, sem ChatGPT, sem Higgsfield</b> — você gera seus vídeos com os nossos motions, direto da biblioteca, sem assinatura de IA nenhuma.</p></details>
+      <details><summary>E se não servir pra mim?<span class="plus">+</span></summary>
+        <p>Você tem <b>7 dias de garantia incondicional</b>. Entra, assiste, testa — se não fizer sentido, pede o reembolso dentro do prazo e devolvemos 100% do valor.</p></details>
+      <details><summary>Como recebo o acesso?<span class="plus">+</span></summary>
+        <p>Logo após a confirmação do pagamento, você recebe o acesso à <b>área de membros</b> e já pode escolher o primeiro motion do seu nicho.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FINAL ══════════ -->
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>Motion Irresistível</span>
+    <h2>Seu próximo vídeo pode ser o que <span class="lime">para o dedo</span> do seu cliente.</h2>
+    <p class="sub" style="margin:0 auto 30px">+200 motions prontos por nicho, com narração humanizada e sem pagar plataforma de IA, por um pagamento único de R$ 27 — e 7 dias pra testar sem risco.</p>
+    <a class="cta buy" href="#oferta">QUERO OS +200 MOTIONS POR R$ 27 →</a>
+    <div class="micro"><span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:17px">
+      <span class="play" style="width:28px;height:28px;border-radius:9px"><svg width="11" height="13" viewBox="0 0 14 16"><path d="M1 1.5v13l12-6.5z" fill="#141503"/></svg></span>
+      <span>Motion Irresistível</span>
+    </div>
+    <p>Um produto Perfil Irresistível · @perfilirresistivel</p>
+    <p>O Motion Irresistível é uma biblioteca de motions prontos. Resultados dependem da sua oferta, do seu mercado e da sua execução — não prometemos renda, vendas ou faturamento.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="sticky-in">
+    <div class="p">R$ 27<small>+200 motions · pagamento único</small></div>
+    <a class="cta buy" href="#oferta">QUERO ACESSO →</a>
+  </div>
+</div>
+<div class="toast" id="toast">Página pronta — falta só conectar o link de checkout de R$ 27 nos botões.</div>
+
+<script>window.ASSETS = {};</script>
+<script src="assets-apresentacao.js"></script>
+<script src="assets-burger.js"></script>
+<script src="assets-pizza.js"></script>
+<script src="assets-nichos.js"></script>
+<script>
+document.querySelectorAll("[data-asset]").forEach(function(el){ el.src = ASSETS[el.getAttribute("data-asset")]; });
+document.querySelectorAll("[data-poster]").forEach(function(el){ el.poster = ASSETS[el.getAttribute("data-poster")]; });
+</script>
+<script>
+/* ════════════════════════════════════════════════════════════════
+   COLE AQUI O LINK DO CHECKOUT (R$ 27) quando estiver criado.
+   Ex.: var CHECKOUT_URL = "https://pay.cakto.com.br/xxxx";
+   Enquanto estiver vazio, os botões levam pra seção da oferta.
+   ════════════════════════════════════════════════════════════════ */
+var CHECKOUT_URL = "";
+
+document.querySelectorAll(".buy").forEach(function(b){
+  b.addEventListener("click", function(e){
+    if (CHECKOUT_URL) { b.href = CHECKOUT_URL; return; }
+    var inOffer = b.closest("#oferta") || b.closest(".final") || b.closest(".sticky");
+    if (inOffer) {
+      e.preventDefault();
+      var t = document.getElementById("toast");
+      t.classList.add("show");
+      setTimeout(function(){ t.classList.remove("show"); }, 3600);
+    }
+  });
+});
+
+
+/* ═══ vídeo de apresentação do hero: MP4 real com narração pt-BR ═══ */
+(function(){
+  var video = document.getElementById("heroVideo");
+  var cta = document.getElementById("soundCta");
+  if (!video || !cta) return;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced) { video.removeAttribute("autoplay"); video.pause(); }
+  cta.addEventListener("click", function(){
+    var demo = document.getElementById("demoVideo");
+    if (demo && !demo.muted) { demo.pause(); demo.muted = true; demo.loop = true; demo.controls = false;
+      document.getElementById("demoSoundCta").classList.remove("hide"); }
+    video.muted = false;
+    video.loop = false;
+    video.currentTime = 0;
+    video.controls = true;
+    cta.classList.add("hide");
+    var p = video.play();
+    if (p && p.catch) p.catch(function(){});
+  });
+  video.addEventListener("ended", function(){
+    video.controls = false;
+    video.muted = true;
+    video.loop = true;
+    cta.classList.remove("hide");
+    video.play().catch(function(){});
+  });
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(e){
+      /* fora da tela o vídeo para de decodificar; volta sozinho no modo mudo */
+      if (!e[0].isIntersecting) video.pause();
+      else if (video.muted && !reduced) video.play().catch(function(){});
+    }, {threshold:.25}).observe(video);
+  }
+  document.addEventListener("visibilitychange", function(){
+    if (document.hidden) video.pause();
+    else if (video.muted && !reduced) video.play().catch(function(){});
+  });
+})();
+
+/* animações só rodam com o bloco na tela (celular agradece) */
+if ("IntersectionObserver" in window){
+  var pauseIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      e.target.classList.toggle("paused", !e.isIntersecting);
+    });
+  }, {threshold:.05});
+  [".phones", ".marquee", "#demoScreen"].forEach(function(sel){
+    var el = document.querySelector(sel);
+    if (el) pauseIO.observe(el);
+  });
+}
+
+/* marquee de nichos */
+var nichosMQ = ["Hamburgueria","Pizzaria","Salão de beleza","Nail design","Historinhas","Religiosos","Empresarial","Produto","VSL","Influenciadores","Reels que param o dedo"];
+var mqHTML = nichosMQ.map(function(n){ return "<span>"+n+"</span>"; }).join("");
+document.getElementById("mq").innerHTML = mqHTML + mqHTML;
+
+/* grade de nichos */
+var nichos = [
+  ["Hamburgueria","oferta · combo · delivery"],["Pizzaria","forno · delivery · promoção"],
+  ["Salão de beleza","agenda · transformação"],["Nail design","gel · alongamento · agenda"],
+  ["Historinhas","conteúdo que prende"],["Religiosos","culto · evento · mensagem"],
+  ["Empresarial","autoridade · apresentação"],["Produto","demonstração · oferta"],
+  ["VSL","venda com narração"],["Influenciadores","Reels · gancho · CTA"]
+];
+document.getElementById("niches").innerHTML = nichos.map(function(n){
+  return '<div class="niche"><div class="dot"></div>'+n[0]+'<span>'+n[1]+'</span></div>';
+}).join("");
+
+/* demonstração interativa por nicho */
+var DEMO = [
+  {tab:"🍔 Hamburgueria", video:ASSETS["motion-burger.mp4"], poster:ASSETS["motion-burger-poster.jpg"], rec:"MOTION · HAMBURGUERIA · 0:40",
+   label:"Vídeo de motion de hamburgueria em vídeo real: carne na grelha com chama, brasa e fumaça, queijo derretendo e o burger herói, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp.", tag:"Só hoje",
+   big:'O smash mais<br><em>pedido da cidade</em>', small:"Peça agora e receba quentinho em casa",
+   title:"Hamburgueria que dá fome em 3 segundos",
+   float:"Combo do dia<small>Peça pelo WhatsApp</small>",
+   desc:"Motions de oferta, combo do dia, delivery e lançamento — com vídeo real do produto, texto grande que para o dedo e chamada direta pro pedido.",
+   script:"Narração natural em português apresentando o produto cena a cena — gancho, desejo, oferta e chamada pra pedir pelo WhatsApp, já sincronizada com o vídeo."},
+  {tab:"🍕 Pizzaria", video:ASSETS["motion-pizza.mp4"], poster:ASSETS["motion-pizza-poster.jpg"], rec:"MOTION · PIZZARIA · 0:40",
+   label:"Vídeo de motion de pizzaria em vídeo real: o queijo puxando, a massa nas mãos e a pizza assando no forno de tijolo, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp.", tag:"Forno a lenha",
+   big:'Pizza saindo<br><em>do forno agora</em>', small:"Delivery aberto até às 23h",
+   title:"Pizzaria com cheiro de forno na tela",
+   float:"Delivery aberto<small>Até às 23h · peça já</small>",
+   desc:"Queijo puxando, chama do forno e promoção da noite, em vídeo real: motions feitos pra transformar vontade em pedido no WhatsApp.",
+   script:"Narração natural em português apresentando a pizza cena a cena — gancho, desejo, oferta e chamada pra pedir pelo WhatsApp, já sincronizada com o vídeo."},
+  {tab:"💅 Nail design", video:ASSETS["motion-nail.mp4"], poster:ASSETS["motion-nail-poster.jpg"], rec:"MOTION · NAIL DESIGN · 0:12",
+   label:"Vídeo de motion de nail design: unhas de gel vermelhas em macro e a aplicação no salão, com narração em português do Brasil.", tag:"Agenda aberta",
+   big:'Unha de gel<br>que <em>dura 21 dias</em>', small:"Chama no WhatsApp e garante seu horário",
+   title:"Nail design com agenda sempre cheia",
+   float:"Agenda da semana<small>Horários abertos</small>",
+   desc:"Motions de alongamento, esmaltação em gel e abertura de agenda — estética premium que valoriza seu trabalho e chama pro agendamento.",
+   script:"“Unha de gel impecável por até 21 dias, sem descascar e sem perder o brilho. A agenda da semana tá aberta — garante seu horário no WhatsApp!”"},
+  {tab:"💈 Salão & barbearia", video:ASSETS["motion-barber.mp4"], poster:ASSETS["motion-barber-poster.jpg"], rec:"MOTION · SALÃO & BARBEARIA · 0:11",
+   label:"Vídeo de motion de salão e barbearia: o barbeiro cortando o cabelo e alinhando a barba na navalha, com narração em português do Brasil.", tag:"Horários da semana",
+   big:'Seu visual novo<br><em>começa aqui</em>', small:"Agende pelo link da bio",
+   title:"Salão e barbearia com presença de marca grande",
+   float:"Agende seu horário<small>Pelo link da bio</small>",
+   desc:"Transformação, antes e depois, agenda da semana e pacotes: motions com cara de campanha profissional pro seu salão ou barbearia.",
+   script:"“Seu visual novo começa aqui: corte na régua, barba alinhada e acabamento de respeito. Agende seu horário pelo link da bio!”"},
+  {tab:"🎬 VSL & produto", video:ASSETS["motion-vsl.mp4"], poster:ASSETS["motion-vsl-poster.jpg"], rec:"MOTION · VSL / PRODUTO · 0:11",
+   label:"Vídeo de motion de VSL e produto: celular em estúdio escuro, luz dramática e chamada para garantir, com narração em português do Brasil.", tag:"Oferta especial",
+   big:'Você precisa<br><em>ver isso</em>', small:"Toque e garanta o seu",
+   title:"VSL e produto com narração que vende",
+   float:"Oferta especial<small>Toque e garanta o seu</small>",
+   desc:"Motions horizontais pra página de vendas, demonstração de produto e criativo de anúncio — gancho forte, benefício claro e CTA direto.",
+   script:"“Você precisa ver isso: em poucos segundos eu te mostro como funciona, o que você recebe e como garantir o seu ainda hoje. Toque e aproveite!”"}
+];
+
+var tabsEl = document.getElementById("tabs");
+DEMO.forEach(function(d, i){
+  var b = document.createElement("button");
+  b.className = "tab" + (i === 0 ? " on" : "");
+  b.textContent = d.tab;
+  b.setAttribute("role","tab");
+  b.addEventListener("click", function(){ selectDemo(i); });
+  tabsEl.appendChild(b);
+});
+
+/* vídeo de motion de cada nicho: só o selecionado carrega e toca */
+var demoVideo = document.getElementById("demoVideo");
+var demoCta = document.getElementById("demoSoundCta");
+var demoInView = false;
+var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reducedMotion) { demoVideo.removeAttribute("autoplay"); demoVideo.pause(); }
+
+function demoPlayMuted(){
+  if (!demoInView || reducedMotion || !demoVideo.muted) return;
+  var p = demoVideo.play(); if (p && p.catch) p.catch(function(){});
+}
+demoCta.addEventListener("click", function(){
+  var hero = document.getElementById("heroVideo");
+  if (hero && !hero.muted) { hero.pause(); hero.muted = true; hero.loop = true; hero.controls = false;
+    document.getElementById("soundCta").classList.remove("hide"); }
+  demoVideo.muted = false;
+  demoVideo.loop = false;
+  demoVideo.currentTime = 0;
+  demoVideo.controls = true;
+  demoCta.classList.add("hide");
+  var p = demoVideo.play(); if (p && p.catch) p.catch(function(){});
+});
+demoVideo.addEventListener("ended", function(){
+  demoVideo.controls = false;
+  demoVideo.muted = true;
+  demoVideo.loop = true;
+  demoCta.classList.remove("hide");
+  demoPlayMuted();
+});
+if ("IntersectionObserver" in window){
+  new IntersectionObserver(function(e){
+    demoInView = e[0].isIntersecting;
+    if (!demoInView) demoVideo.pause();
+    else demoPlayMuted();
+  }, {threshold:.3}).observe(demoVideo);
+} else { demoInView = true; }
+document.addEventListener("visibilitychange", function(){
+  if (document.hidden) demoVideo.pause(); else demoPlayMuted();
+});
+
+function selectDemo(i){
+  var d = DEMO[i];
+  document.querySelectorAll(".tab").forEach(function(t, j){ t.classList.toggle("on", j === i); });
+  demoVideo.pause();
+  demoVideo.muted = true;
+  demoVideo.loop = true;
+  demoVideo.controls = false;
+  demoCta.classList.remove("hide");
+  demoVideo.poster = d.poster;
+  demoVideo.src = d.video;
+  demoVideo.setAttribute("aria-label", d.label);
+  demoVideo.load();
+  demoPlayMuted();
+  document.getElementById("demoRec").innerHTML = "<b>▶</b> " + d.rec;
+  document.getElementById("demoTitle").textContent = d.title;
+  document.getElementById("demoDesc").textContent = d.desc;
+  document.getElementById("demoScript").textContent = d.script;
+  ["demoScreen","demoInfo"].forEach(function(id){
+    var el = document.getElementById(id);
+    el.classList.remove("fadein"); void el.offsetWidth; el.classList.add("fadein");
+  });
+}
+
+/* barra fixa aparece depois do hero */
+var sticky = document.getElementById("sticky");
+window.addEventListener("scroll", function(){
+  sticky.classList.toggle("show", window.scrollY > window.innerHeight * 0.85);
+}, {passive:true});
+</script>
+</body>
+</html>
