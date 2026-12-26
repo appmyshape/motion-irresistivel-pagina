@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
-<title>Motion Irresistível — +200 motions prontos por nicho por R$ 27</title>
-<meta name="description" content="Gere seus vídeos com nossos motions: mais de 200 motions prontos por nicho, com narração humanizada. Sem Claude, sem ChatGPT, sem Higgsfield, sem pagar nenhuma plataforma de IA. Pagamento único de R$ 27.">
+<title>Motion Irresistível — vídeo profissional em poucos minutos, sem pagar IA nem editor, por R$ 27</title>
+<meta name="description" content="Edite seus vídeos em poucos minutos, sem entender de IA: mais de 200 modelos prontos por tipo de negócio, com narração incluída, pra Reels, Stories, propagandas e anúncios profissionais. Sem pagar Claude Code, ChatGPT Pro, Higgsfield, sem gastar com crédito de IA e sem contratar editor. Pagamento único de R$ 27.">
+<link rel="preload" as="image" href="asset-1.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Anton&family=Fraunces:opsz,wght@9..144,900&family=Italiana&family=Bebas+Neue&family=Archivo:wdth,wght@62..125,700;62..125,800&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
@@ -54,6 +55,21 @@ h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;margin:20px 0 14px}
 .chip{font-size:13.5px;font-weight:700;color:#e8e8e2;background:rgba(255,255,255,.07);border:1px solid var(--line);
   padding:9px 16px;border-radius:999px}
 .chip b{color:var(--lime)}
+.updates-banner{display:flex;align-items:center;justify-content:center;gap:16px;max-width:820px;margin:22px auto 0;
+  padding:18px 24px;border-radius:22px;text-align:left;
+  background:linear-gradient(120deg,rgba(198,241,63,.16),rgba(198,241,63,.05) 58%,rgba(255,178,36,.08));
+  border:1px solid rgba(198,241,63,.55);box-shadow:0 18px 44px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.1)}
+.updates-banner .ub-icon{flex:none;width:48px;height:48px;border-radius:15px;background:var(--lime);color:#141503;
+  display:grid;place-items:center;box-shadow:0 10px 26px rgba(198,241,63,.32)}
+.updates-banner .ub-kicker{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:4px}
+.updates-banner p{font-family:Sora,sans-serif;font-size:clamp(16px,2.3vw,20px);font-weight:700;line-height:1.35;color:var(--txt)}
+.updates-banner p b{color:var(--lime)}
+.updates-banner p .ub-free{white-space:nowrap}
+@media(max-width:620px){
+  .updates-banner{flex-direction:column;text-align:center;gap:12px;padding:20px 18px}
+  .updates-banner p .ub-free{white-space:normal}
+}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:#141503;
   font-family:Sora,sans-serif;font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;
   padding:19px 38px;border-radius:999px;box-shadow:0 14px 38px rgba(198,241,63,.28);transition:transform .15s,box-shadow .15s;min-height:56px}
@@ -129,6 +145,18 @@ h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;margin:20px 0 14px}
   background:rgba(0,0,0,.62);padding:5px 10px;border-radius:99px}
 .vid-badge b{color:var(--lime)}
 .present-cap{max-width:660px;margin:24px auto 0;color:var(--mut);font-size:14.5px}
+/* ===== loop: área de membros por dentro ===== */
+.tour{margin:38px auto 0}
+.tour-phone{width:min(340px,86vw);aspect-ratio:1/2;margin:0 auto;border-radius:40px;padding:9px;position:relative;
+  background:linear-gradient(160deg,#2a2a31,#101014);border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 40px 80px rgba(0,0,0,.65),0 0 0 1px rgba(198,241,63,.12),inset 0 1px 0 rgba(255,255,255,.18)}
+.tour-phone video{width:100%;height:100%;object-fit:cover;border-radius:32px;background:#000;display:block}
+.tour-badge{position:absolute;top:22px;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap;
+  font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.14em;
+  background:rgba(0,0,0,.72);border:1px solid rgba(198,241,63,.45);padding:6px 12px;border-radius:99px}
+.tour-badge b{color:var(--lime)}
+.tour-cap{max-width:620px;margin:22px auto 0;color:var(--mut);font-size:15.5px}
+.tour-cap b{color:var(--txt)}
 .present-cap b{color:var(--txt)}
 /* cartão flutuante da demonstração por nicho */
 .float-card{position:absolute;top:70px;right:14px;z-index:3;display:flex;align-items:center;gap:10px;
@@ -353,28 +381,48 @@ footer p{max-width:680px;margin:8px auto 0}
       <span>Motion Irresistível<small>by Perfil Irresistível</small></span>
     </div>
 
-    <h1>Gere seus vídeos com os nossos <span class="hl">Motions</span></h1>
-    <div class="sem-strip" aria-label="Sem Claude, sem ChatGPT, sem Higgsfield, sem precisar pagar nenhuma plataforma de IA">
-      <span class="sem"><i>✕</i> Sem Claude</span>
-      <span class="sem"><i>✕</i> Sem ChatGPT</span>
+    <h1>Vídeo profissional em <span class="hl">poucos minutos</span> — sem pagar IA, sem contratar editor</h1>
+    <div class="sem-strip" aria-label="Sem Claude Code, sem ChatGPT Pro, sem Higgsfield e sem gastar com crédito de IA">
+      <span class="sem"><i>✕</i> Sem Claude Code</span>
+      <span class="sem"><i>✕</i> Sem ChatGPT Pro</span>
       <span class="sem"><i>✕</i> Sem Higgsfield</span>
-      <span class="sem wide"><i>✓</i> Sem precisar pagar nenhuma plataforma de IA</span>
+      <span class="sem wide"><i>✓</i> Sem gastar com crédito de IA</span>
     </div>
-    <p class="lead" style="margin-top:26px">Mais de <b>200 motions prontos</b>, verticais e horizontais, organizados <b>por nicho</b> e com <b>narração humanizada</b>. Você escolhe o motion, troca a marca e o texto, gera seu vídeo e publica — sem After Effects e sem saber programar.</p>
+    <p class="lead" style="margin-top:26px">Você <b>não precisa entender de IA</b> nem saber editar vídeo. São mais de <b>200 modelos prontos</b> (os Motions), separados por tipo de negócio e com <b>narração já incluída</b>. Você escolhe o modelo, troca pelo nome e pelas fotos do seu negócio e, em poucos minutos, o vídeo está pronto pra postar: <b>Reels, Stories, propagandas e anúncios</b> com cara profissional.</p>
+
+    <div class="tour">
+      <div class="tour-phone">
+        <video id="tourVideo" src="asset-13.mp4"
+               poster="asset-2.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Vídeo em loop mostrando a área de membros por dentro: rolando a biblioteca de Motions, tocando em um motion, abrindo o detalhe e mostrando os botões de ouvir a narração e copiar a referência."></video>
+        <div class="tour-badge"><b>●</b> POR DENTRO DA ÁREA DE MEMBROS</div>
+      </div>
+      <p class="tour-cap"><b>É assim por dentro:</b> você rola, escolhe um Motion, toca pra abrir e os botões já estão lá — <b>ouvir a narração</b> e <b>copiar a referência</b>. Simples assim, direto do celular.</p>
+    </div>
 
     <div class="chips">
-      <span class="chip"><b>+200</b> motions</span>
-      <span class="chip">Vertical <b>9:16</b> + Horizontal <b>16:9</b></span>
-      <span class="chip">Narração <b>humanizada incluída</b></span>
-      <span class="chip"><b>Zero</b> plataforma de IA paga</span>
-      <span class="chip"><b>10 nichos</b> prontos</span>
+      <span class="chip"><b>+200</b> modelos prontos</span>
+      <span class="chip">Pronto em <b>poucos minutos</b></span>
+      <span class="chip"><b>Reels</b> · Stories · Anúncios</span>
+      <span class="chip">Narração <b>já incluída</b></span>
+      <span class="chip">Sem pagar <b>IA nem editor</b></span>
+    </div>
+
+    <div class="updates-banner" role="note" aria-label="Atualizações e adições de Motions mensais, sem pagar nem mais 1 centavo por isso, sem mensalidades">
+      <span class="ub-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+      </span>
+      <div>
+        <span class="ub-kicker">Biblioteca viva · todo mês tem novidade</span>
+        <p><b>Atualizações e adições de Motions mensais</b> — sem pagar <span class="ub-free">nem mais 1 centavo</span> por isso. <b>Sem mensalidades.</b></p>
+      </div>
     </div>
 
     <div class="hero-price">
       <div class="from">Biblioteca completa · pagamento único</div>
       <div class="val"><sup>R$</sup>27<sup>,00</sup></div>
       <p class="note">Sem mensalidade · Acesso imediato · 7 dias de garantia</p>
-      <a class="cta buy" href="https://pay.cakto.com.br/33yajki_1551045">QUERO OS +200 MOTIONS →</a>
+      <a class="cta buy" href="#oferta">QUERO OS +200 MOTIONS →</a>
       <div class="micro">
         <span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span>
       </div>
@@ -382,7 +430,7 @@ footer p{max-width:680px;margin:8px auto 0}
 
     <div class="phones">
       <div class="phone left" aria-hidden="true"><div class="screen">
-        <img data-asset="nail.webp" alt="" decoding="async">
+        <img src="asset-3.webp" alt="" decoding="async">
         <div class="notch"></div><div class="rec"><b>●</b> 9:16 · NAIL DESIGN</div>
         <div class="motion-txt"><span class="tag">Agenda aberta</span>
           <div class="big">Unha de gel<br>que <em>dura 21 dias</em></div>
@@ -391,9 +439,9 @@ footer p{max-width:680px;margin:8px auto 0}
       </div></div>
 
       <div class="phone main"><div class="screen player">
-        <video class="hero-video" id="heroVideo" data-asset="motion-apresentacao.mp4"
-               data-poster="motion-poster.jpg" autoplay muted loop playsinline preload="metadata"
-               aria-label="Vídeo de apresentação do Motion Irresistível, com narração em português do Brasil: um motion de hamburgueria em foto real cinematográfica, sem Claude, sem ChatGPT, sem Higgsfield e sem pagar plataforma de IA, fechando com mais de 200 motions prontos por nicho por R$ 27."></video>
+        <video class="hero-video" id="heroVideo" src="asset-14.mp4"
+               poster="asset-4.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Vídeo de apresentação do Motion Irresistível, com narração em português do Brasil: um vídeo de hamburgueria com imagem real, sem pagar Claude Code, ChatGPT Pro, Higgsfield nem crédito de IA, fechando com mais de 200 modelos prontos por R$ 27."></video>
         <div class="notch"></div>
         <div class="vid-badge"><b>▶</b> APRESENTAÇÃO · 0:46</div>
         <button class="sound-cta" id="soundCta" type="button" aria-label="Assistir ao vídeo de apresentação com narração em português">
@@ -403,7 +451,7 @@ footer p{max-width:680px;margin:8px auto 0}
       </div></div>
 
       <div class="phone right" aria-hidden="true"><div class="screen">
-        <img data-asset="pizza.webp" alt="" decoding="async">
+        <img src="asset-5.webp" alt="" decoding="async">
         <div class="notch"></div><div class="rec"><b>●</b> 9:16 · PIZZARIA</div>
         <div class="motion-txt"><span class="tag">Forno a lenha</span>
           <div class="big">Pizza saindo<br><em>do forno agora</em></div>
@@ -411,7 +459,7 @@ footer p{max-width:680px;margin:8px auto 0}
         <div class="timeline"><i></i></div>
       </div></div>
     </div>
-    <p class="present-cap"><b>▶ Vídeo de apresentação com narração</b> — toque em “Assistir com narração” e ouça: é assim que um motion da biblioteca apresenta o produto, a oferta e a chamada pra ação.</p>
+    <p class="present-cap"><b>▶ Aperte o play e ouça a narração</b> — é assim que fica o seu vídeo: bonito, explicado e chamando o cliente pra comprar.</p>
   </div>
 
   <div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
@@ -422,24 +470,24 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="center">
       <span class="eyebrow"><i></i>Você já passou por isso?</span>
-      <h2>O problema nunca foi falta de ideia.<br>Foi <span class="lime">falta de motion pronto.</span></h2>
-      <p class="sub">Quem vende no Instagram sabe: vídeo parado não para o dedo de ninguém. Mas produzir motion do zero trava quase todo mundo.</p>
+      <h2>Você sabe que precisa de vídeo.<br>O problema é <span class="lime">quanto custa fazer um.</span></h2>
+      <p class="sub">Editor cobra caro, IA é confusa e ainda pede assinatura. Aí o vídeo nunca sai — e quem posta todo dia fica com o cliente.</p>
     </div>
 
     <div class="pain-grid">
-      <div class="pain"><div class="q">Paguei plataforma de IA pra gerar vídeo e veio um motion genérico, feio, igual ao de todo mundo.</div>
-        <p>Plataforma genérica gera vídeo genérico — e ainda cobra mensalidade. <b>Você precisa de motion estruturado por nicho</b>, com cena, texto, ritmo e narração já pensados.</p></div>
-      <div class="pain"><div class="q">Não sei programar, não uso After Effects e não vou pagar um editor pra cada vídeo.</div>
-        <p>Motion profissional não pode depender de software caro, de código nem de assinatura de IA. <b>Você escolhe o motion, troca a marca e gera seu vídeo.</b></p></div>
-      <div class="pain"><div class="q">Atendo cliente local e perco horas pensando no que postar pra hamburgueria, salão, pizzaria…</div>
-        <p>Com a biblioteca por nicho, <b>o motion do seu cliente já está pronto</b> — é escolher, adaptar e entregar.</p></div>
-      <div class="pain"><div class="q">Meu vídeo até fica bonito, mas sem narração ninguém entende a oferta.</div>
-        <p>Todo motion já vem com <b>narração humanizada</b>: ele explica, vende e chama pra ação enquanto a imagem prende o olho.</p></div>
+      <div class="pain"><div class="q">Fui ver IA pra fazer vídeo e só achei assinatura cara e um monte de crédito pra comprar.</div>
+        <p>Claude Code, ChatGPT Pro, Higgsfield… cada um cobrando por mês, e o vídeo ainda sai genérico. <b>Você não precisa pagar nada disso</b> pra ter vídeo profissional.</p></div>
+      <div class="pain"><div class="q">Não entendo de edição e contratar um editor pra cada vídeo sai caro demais.</div>
+        <p>É exatamente pra você: <b>modelo pronto, você só troca pelo seu negócio</b> e o vídeo fica pronto em poucos minutos. Sem programa complicado e sem pagar editor.</p></div>
+      <div class="pain"><div class="q">Toda semana eu travo pensando no que postar pra divulgar meu negócio.</div>
+        <p>Os modelos já vêm separados por tipo de negócio — hamburgueria, pizzaria, salão e muito mais. <b>É escolher um, trocar o nome e postar.</b></p></div>
+      <div class="pain"><div class="q">Até faço um vídeo no celular, mas ninguém entende o que eu estou vendendo.</div>
+        <p>Todo modelo já vem com <b>narração pronta</b>: uma voz natural explica sua oferta e chama o cliente, enquanto a imagem prende o olho.</p></div>
     </div>
 
     <div class="turn">
-      <h3>É exatamente pra quem ficou de fora que o <span class="lime">Motion Irresistível</span> foi feito.</h3>
-      <p>Não é uma pasta de referências pra programador. É uma biblioteca de motions prontos pro dono do negócio, pro social media e pro iniciante — <b>sem Claude, sem ChatGPT, sem Higgsfield</b> e com o caminho mastigado da escolha até a publicação.</p>
+      <h3>A solução rápida: <span class="lime">modelo pronto, vídeo pronto.</span></h3>
+      <p>Você escolhe o Motion do seu tipo de negócio, troca pelo seu nome, suas fotos e sua oferta — e pronto. As <b>referências são aceitas em qualquer IA</b>, mas você <b>não precisa pagar Claude Code, ChatGPT Pro, Higgsfield nem gastar com crédito de IA</b>. E muito menos contratar editor.</p>
     </div>
   </div>
 </section>
@@ -449,22 +497,22 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="center">
       <span class="eyebrow"><i></i>Veja funcionando</span>
-      <h2>Escolha o nicho.<br>O motion já vem <span class="lime">pensado pra ele.</span></h2>
-      <p class="sub">Toque em um nicho e veja o <b style="color:var(--txt)">vídeo de motion</b> dele rodando — produto apresentado cena a cena, com narração humanizada e chamada pra ação. Toque em “Assistir com narração” pra ouvir.</p>
+      <h2>Escolha seu tipo de negócio.<br>O modelo já vem <span class="lime">pensado pra ele.</span></h2>
+      <p class="sub">Toque em um tipo de negócio e veja o vídeo rodando, com narração e chamada pro cliente. É só trocar pelo seu nome e suas fotos. Toque em “Assistir com narração” pra ouvir.</p>
     </div>
 
     <div class="tabs" id="tabs" role="tablist"></div>
 
     <div class="demo">
       <div class="phone"><div class="screen player" id="demoScreen">
-        <video class="hero-video" id="demoVideo" data-asset="motion-burger.mp4"
-               data-poster="motion-burger-poster.jpg" muted loop playsinline preload="none"
+        <video class="hero-video" id="demoVideo" src="asset-15.mp4"
+               poster="asset-6.jpg" muted loop playsinline preload="none"
                aria-label="Vídeo de motion de hamburgueria em vídeo real: carne na grelha com chama, brasa e fumaça, queijo derretendo e o burger herói, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp."></video>
         <div class="notch"></div>
         <div class="vid-badge" id="demoRec"><b>▶</b> MOTION · HAMBURGUERIA · 0:40</div>
         <button class="sound-cta" id="demoSoundCta" type="button" aria-label="Assistir ao motion deste nicho com narração em português">
           <span class="sc-play"><svg width="15" height="17" viewBox="0 0 14 16"><path d="M1 1.5v13l12-6.5z" fill="#c6f13f"/></svg></span>
-          <span><b>Assistir com narração</b><small>vídeo de motion deste nicho · voz natural</small></span>
+          <span><b>Assistir com narração</b><small>vídeo deste tipo de negócio · voz natural</small></span>
         </button>
       </div></div>
 
@@ -472,9 +520,9 @@ footer p{max-width:680px;margin:8px auto 0}
         <h3 id="demoTitle">Hamburgueria que dá fome em 3 segundos</h3>
         <p id="demoDesc">Motions de oferta, combo do dia, delivery e lançamento — com imagem real do produto, texto grande que para o dedo e chamada direta pro pedido.</p>
         <div class="spec">
-          <div><span class="ic">▶</span><div><b id="spec1t">Vertical e horizontal</b><span id="spec1">9:16 pra Reels, Stories e anúncio · 16:9 pra YouTube e tela da loja.</span></div></div>
-          <div><span class="ic">🎙</span><div><b>Narração humanizada incluída</b><span id="spec2">A voz já vem no motion: natural, vendedora e no ritmo do vídeo.</span></div></div>
-          <div><span class="ic">✎</span><div><b>Você só troca marca e texto</b><span id="spec3">Nome, preço, WhatsApp e cores — o resto da estrutura já está pronta.</span></div></div>
+          <div><span class="ic">▶</span><div><b id="spec1t">Formato certo pra cada lugar</b><span id="spec1">Em pé, pra Reels, Stories e anúncios · deitado, pra YouTube e propaganda.</span></div></div>
+          <div><span class="ic">🎙</span><div><b>Narração já incluída</b><span id="spec2">A voz já vem pronta no modelo: natural e no ritmo do vídeo. Você não grava nada.</span></div></div>
+          <div><span class="ic">✎</span><div><b>Você só troca pelo seu negócio</b><span id="spec3">Nome, fotos, preço e WhatsApp — o resto já vem pronto no modelo.</span></div></div>
         </div>
         <div class="promptbox">
           <div class="lbl">Narração que já vem no motion</div>
@@ -490,42 +538,42 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="center">
       <span class="eyebrow"><i></i>O que você recebe</span>
-      <h2>Não é só uma pasta de vídeos.<br>É o <span class="lime">sistema completo</span> pra gerar.</h2>
+      <h2>Tudo pronto pra você<br><span class="lime">só trocar e postar</span></h2>
     </div>
 
     <div class="stack">
       <div class="item hero-item">
         <div>
           <span class="num">01 · A BIBLIOTECA</span>
-          <h3>Motions verticais e horizontais, organizados por nicho</h3>
-          <p>Nada de caçar arquivo em pasta bagunçada. Você entra na <b>área de membros</b>, escolhe o nicho, vê o motion rodando, personaliza com a sua marca e gera o seu vídeo. <b>9:16</b> pra Reels, Stories e anúncios. <b>16:9</b> pra VSL, YouTube e apresentação.</p>
+          <h3>Mais de 200 modelos de vídeo, separados por tipo de negócio</h3>
+          <p>Você entra na <b>área de membros</b> (igual ao vídeo lá em cima), rola a biblioteca, toca no modelo que gostou e troca pelo seu negócio. Tem formato de celular, pra <b>Reels, Stories e anúncios</b>, e formato deitado, pra <b>YouTube e propaganda</b>.</p>
         </div>
         <div class="bigcount">+200<small>motions prontos</small></div>
       </div>
 
       <div class="item"><span class="num">02</span>
-        <h3>Personalize com a sua marca</h3>
-        <p>Troque <b>nome, oferta, preço, cores e WhatsApp</b> direto no motion. Personalizou, gerou o seu vídeo — sem abrir nenhuma plataforma de IA.</p></div>
+        <h3>Troque pelo seu negócio</h3>
+        <p>Coloque <b>seu nome, sua oferta, seu preço e seu WhatsApp</b>. As referências são <b>aceitas em qualquer IA</b> — sem precisar pagar assinatura cara nem comprar crédito.</p></div>
 
       <div class="item"><span class="num">03</span>
-        <h3>Narração humanizada em todos</h3>
-        <p>Todo motion já vem com <b>voz natural e vendedora</b>. Seu motion não fica mudo: ele explica a oferta e chama pra ação.</p></div>
+        <h3>Narração já incluída</h3>
+        <p>Você não precisa gravar sua voz. Todo modelo já vem com <b>narração pronta</b>, explicando a oferta e chamando o cliente.</p></div>
 
       <div class="item"><span class="num">04</span>
-        <h3>Tutorial passo a passo</h3>
-        <p>Dentro da área de membros, o caminho completo pra <b>personalizar, gerar e baixar</b> seu vídeo — mesmo que você nunca tenha feito um.</p></div>
+        <h3>Passo a passo bem simples</h3>
+        <p>Um tutorial curto dentro da área de membros, <b>como receita de bolo</b>: escolher, trocar, baixar e postar. Mesmo que você nunca tenha editado um vídeo.</p></div>
 
       <div class="item"><span class="num">05</span>
-        <h3>Área de membros premium</h3>
-        <p>Preto e grafite, caixas em vidro, busca por nicho e formato. <b>Acha o motion certo em segundos</b>, no celular ou no PC.</p></div>
+        <h3>Área de membros fácil de usar</h3>
+        <p>Busca pelo seu tipo de negócio e <b>acha o modelo certo em segundos</b>, no celular ou no computador. Igualzinho ao vídeo do começo da página.</p></div>
 
       <div class="item"><span class="num">06</span>
-        <h3>Feito pra vender, não pra enfeitar</h3>
-        <p>Cada motion nasce com <b>gancho, oferta e CTA</b>: parar o dedo, dar vontade e levar pro WhatsApp, pro checkout ou pra loja.</p></div>
+        <h3>Feito pra divulgar, não só pra enfeitar</h3>
+        <p>Cada modelo já nasce com <b>começo que prende, oferta clara e chamada pro WhatsApp</b> ou pra sua loja.</p></div>
 
       <div class="item"><span class="num">07</span>
-        <h3>Use no seu negócio ou nos clientes</h3>
-        <p>Poste na sua loja, rode anúncio ou <b>entregue motion pros seus clientes</b> como social media — sem depender de editor.</p></div>
+        <h3>Economize o editor</h3>
+        <p>Em vez de pagar alguém a cada vídeo, <b>você mesmo faz em poucos minutos</b> — pro seu negócio ou pros seus clientes, se você trabalha com redes sociais.</p></div>
     </div>
   </div>
 </section>
@@ -534,9 +582,9 @@ footer p{max-width:680px;margin:8px auto 0}
 <section style="padding-top:0">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow"><i></i>10 nichos prontos</span>
-      <h2>Seu nicho já está <span class="lime">dentro da biblioteca</span></h2>
-      <p class="sub">Os nichos que mais vendem no Instagram brasileiro — com motion pensado pra dor, pra oferta e pro jeito que esse cliente compra.</p>
+      <span class="eyebrow"><i></i>10 tipos de negócio</span>
+      <h2>Seu tipo de negócio já está <span class="lime">dentro da biblioteca</span></h2>
+      <p class="sub">Modelos pensados pro seu cliente: a oferta certa, do jeito que ele entende e compra.</p>
     </div>
     <div class="niches" id="niches"></div>
   </div>
@@ -547,13 +595,13 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="center">
       <span class="eyebrow"><i></i>Como funciona</span>
-      <h2>Do clique ao vídeo publicado<br>em <span class="lime">4 passos simples</span></h2>
+      <h2>Do clique ao vídeo postado<br>em <span class="lime">poucos minutos</span></h2>
     </div>
     <div class="steps">
-      <div class="step"><h3>Escolha o motion</h3><p>Entre na área de membros, filtre pelo seu nicho e pelo formato — vertical ou horizontal — e veja o motion rodando.</p></div>
-      <div class="step"><h3>Personalize</h3><p>Troque marca, texto, oferta e WhatsApp. Narração, ritmo e CTA já vêm estruturados no motion.</p></div>
-      <div class="step"><h3>Confira o resultado</h3><p>Veja o motion rodando com a narração humanizada e ajuste o que quiser antes de gerar o vídeo final.</p></div>
-      <div class="step"><h3>Gere e publique</h3><p>Gere seu vídeo com o motion escolhido, baixe e poste no Reels, nos Stories ou no anúncio. Sem pagar plataforma de IA.</p></div>
+      <div class="step"><h3>Escolha o modelo</h3><p>Entre na área de membros, procure pelo seu tipo de negócio e toque no modelo que você gostou.</p></div>
+      <div class="step"><h3>Troque pelo seu negócio</h3><p>Coloque seu nome, suas fotos, sua oferta e seu WhatsApp. A narração já vem pronta.</p></div>
+      <div class="step"><h3>Veja como ficou</h3><p>Assista ao vídeo com a narração e ajuste o que quiser, sem pressa e sem custo extra.</p></div>
+      <div class="step"><h3>Baixe e poste</h3><p>Baixe o vídeo e poste no Reels, nos Stories ou no anúncio. Sem pagar IA e sem contratar editor.</p></div>
     </div>
   </div>
 </section>
@@ -563,37 +611,38 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="center">
       <span class="eyebrow"><i></i>Faça a conta</span>
-      <h2>Um motion avulso custa mais<br>que a <span class="lime">biblioteca inteira</span></h2>
+      <h2>Um vídeo com editor custa mais<br>que a <span class="lime">biblioteca inteira</span></h2>
     </div>
     <div class="vs">
       <div class="vs-col">
-        <h3>Contratar motion avulso</h3>
+        <h3>Contratar um editor</h3>
         <ul>
           <li><span class="x">✕</span>Você paga por <b>cada vídeo</b>, toda vez</li>
-          <li><span class="x">✕</span>Espera o prazo do editor pra postar</li>
-          <li><span class="x">✕</span>Pediu ajuste? Nova espera, novo custo</li>
-          <li><span class="x">✕</span>Sem narração, o preço sobe ainda mais</li>
+          <li><span class="x">✕</span>Espera o prazo dele pra conseguir postar</li>
+          <li><span class="x">✕</span>Pediu um ajuste? Nova espera, novo custo</li>
+          <li><span class="x">✕</span>Quer narração? O preço sobe ainda mais</li>
         </ul>
       </div>
       <div class="vs-col">
-        <h3>Aprender do zero</h3>
+        <h3>Tentar fazer sozinho na IA</h3>
         <ul>
-          <li><span class="x">✕</span>Semanas aprendendo software de edição</li>
-          <li><span class="x">✕</span>Plataforma de IA paga gera vídeo genérico</li>
-          <li><span class="x">✕</span>Você trava na página em branco toda vez</li>
-          <li><span class="x">✕</span>Resultado amador que não para o dedo</li>
+          <li><span class="x">✕</span>Assinatura cara: <b>Claude Code, ChatGPT Pro, Higgsfield</b>…</li>
+          <li><span class="x">✕</span>Ainda tem que <b>comprar crédito</b> pra gerar</li>
+          <li><span class="x">✕</span>Você trava sem saber o que pedir pra IA</li>
+          <li><span class="x">✕</span>O vídeo sai genérico, igual ao de todo mundo</li>
         </ul>
       </div>
       <div class="vs-col win">
         <h3>Motion Irresistível</h3>
         <ul>
-          <li><span class="ok">✓</span><b>+200 motions</b> prontos por nicho</li>
-          <li><span class="ok">✓</span>Narração humanizada em <b>todos</b></li>
-          <li><span class="ok">✓</span>Vertical e horizontal, pra qualquer tela</li>
-          <li><span class="ok">✓</span><b>Sem Claude, ChatGPT ou Higgsfield</b></li>
+          <li><span class="ok">✓</span><b>+200 modelos</b> prontos por tipo de negócio</li>
+          <li><span class="ok">✓</span>Vídeo pronto em <b>poucos minutos</b></li>
+          <li><span class="ok">✓</span>Narração incluída em <b>todos</b></li>
+          <li><span class="ok">✓</span>Referências aceitas em <b>qualquer IA</b></li>
+          <li><span class="ok">✓</span><b>Sem pagar IA, sem crédito, sem editor</b></li>
           <li><span class="ok">✓</span>Usa quantas vezes quiser, sem mensalidade</li>
         </ul>
-        <div class="vs-price">R$ 27<small>pagamento único · menos de R$ 0,14 por motion</small></div>
+        <div class="vs-price">R$ 27<small>pagamento único · menos de R$ 0,14 por modelo</small></div>
       </div>
     </div>
   </div>
@@ -610,19 +659,21 @@ footer p{max-width:680px;margin:8px auto 0}
 
     <div class="offer">
       <div class="tagline">Motion Irresistível · Acesso completo</div>
-      <h3>+200 motions prontos<br>por nicho, com narração humanizada</h3>
+      <h3>+200 modelos de vídeo prontos,<br>com narração incluída</h3>
       <div class="val"><sup>R$</sup>27<sup>,00</sup></div>
       <div class="once">pagamento único · acesso imediato</div>
       <ul>
-        <li><span class="ok">✓</span><span><b>+200 motions</b> verticais (9:16) e horizontais (16:9)</span></li>
-        <li><span class="ok">✓</span><span><b>10 nichos prontos:</b> hamburgueria, pizzaria, salão, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores</span></li>
-        <li><span class="ok">✓</span><span><b>Personalização com a sua marca:</b> nome, oferta, cores e WhatsApp</span></li>
-        <li><span class="ok">✓</span><span><b>Narração humanizada</b> incluída em todos os motions</span></li>
-        <li><span class="ok">✓</span><span><b>Sem precisar pagar</b> nenhuma plataforma de IA — sem Claude, sem ChatGPT, sem Higgsfield</span></li>
-        <li><span class="ok">✓</span><span><b>Área de membros</b> organizada por nicho e formato</span></li>
+        <li><span class="ok">✓</span><span><b>+200 modelos prontos</b> pra Reels, Stories, propagandas e anúncios profissionais</span></li>
+        <li><span class="ok">✓</span><span><b>10 tipos de negócio:</b> hamburgueria, pizzaria, salão, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores</span></li>
+        <li><span class="ok">✓</span><span><b>Você só troca</b> pelo seu nome, suas fotos, sua oferta e seu WhatsApp</span></li>
+        <li><span class="ok">✓</span><span><b>Narração incluída</b> em todos os modelos — sem gravar sua voz</span></li>
+        <li><span class="ok">✓</span><span><b>Referências aceitas em qualquer IA</b> — sem pagar Claude Code, ChatGPT Pro, Higgsfield nem gastar com crédito de IA</span></li>
+        <li><span class="ok">✓</span><span><b>Sem contratar editor:</b> seu vídeo pronto em poucos minutos</span></li>
+        <li><span class="ok">✓</span><span><b>Área de membros</b> fácil de usar, igual ao vídeo do começo da página</span></li>
+        <li><span class="ok">✓</span><span><b>Atualizações e modelos novos todo mês</b>, sem pagar nem mais 1 centavo</span></li>
         <li><span class="ok">✓</span><span><b>7 dias de garantia</b> incondicional</span></li>
       </ul>
-      <a class="cta buy" href="https://pay.cakto.com.br/33yajki_1551045">QUERO ACESSO AGORA POR R$ 27 →</a>
+      <a class="cta buy" href="#oferta">QUERO ACESSO AGORA POR R$ 27 →</a>
       <div class="micro"><span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span></div>
     </div>
   </div>
@@ -635,8 +686,8 @@ footer p{max-width:680px;margin:8px auto 0}
       <div class="seal"><div><b>7</b><span>dias de garantia</span></div></div>
       <div>
         <h2 style="margin-top:0">Entre, veja tudo.<br>Se não for pra você, <span class="lime">devolvemos seu dinheiro.</span></h2>
-        <p class="sub">Você tem 7 dias a partir da compra pra entrar na área de membros, assistir aos motions e gerar seus primeiros vídeos. Se não fizer sentido pro seu momento, é só pedir o reembolso dentro do prazo — <b style="color:var(--txt)">100% do valor, sem burocracia</b>.</p>
-        <p style="margin-top:26px"><a class="cta buy" href="https://pay.cakto.com.br/33yajki_1551045">TESTAR SEM RISCO →</a></p>
+        <p class="sub">Você tem 7 dias a partir da compra pra entrar na área de membros, ver os modelos e fazer seus primeiros vídeos. Se não fizer sentido pra você, é só pedir o reembolso dentro do prazo — <b style="color:var(--txt)">100% do valor, sem burocracia</b>.</p>
+        <p style="margin-top:26px"><a class="cta buy" href="#oferta">TESTAR SEM RISCO →</a></p>
       </div>
     </div>
 
@@ -644,20 +695,20 @@ footer p{max-width:680px;margin:8px auto 0}
       <div class="card">
         <h3><span class="lime">É pra você que…</span></h3>
         <ul>
-          <li><span class="ok">✓</span><span>Tem <b>negócio local</b> e precisa de vídeo que vende toda semana</span></li>
-          <li><span class="ok">✓</span><span>É <b>social media</b> e quer entregar motion pros clientes sem editor</span></li>
-          <li><span class="ok">✓</span><span>Vende <b>produto digital</b> e precisa de VSL e criativo com narração</span></li>
-          <li><span class="ok">✓</span><span>Quer <b>vídeo profissional</b> sem pagar assinatura de plataforma de IA</span></li>
-          <li><span class="ok">✓</span><span>Cria <b>Reels e conteúdo</b> e quer parar o dedo de quem assiste</span></li>
+          <li><span class="ok">✓</span><span>Tem um <b>negócio</b> e precisa divulgar toda semana no Instagram</span></li>
+          <li><span class="ok">✓</span><span><b>Não entende de IA</b> nem de edição — e quer facilidade</span></li>
+          <li><span class="ok">✓</span><span>Está cansado de <b>pagar editor</b> pra cada vídeo</span></li>
+          <li><span class="ok">✓</span><span>Trabalha com <b>redes sociais</b> e quer entregar vídeo pros clientes sem depender de ninguém</span></li>
+          <li><span class="ok">✓</span><span>Quer <b>Reels, Stories e anúncios</b> com cara profissional, feitos em poucos minutos</span></li>
         </ul>
       </div>
       <div class="card">
         <h3>Pra comprar sabendo o que leva</h3>
         <ul>
-          <li><span class="ok">✓</span><span>Você <b>não precisa contratar</b> Claude, ChatGPT, Higgsfield nem nenhuma plataforma de IA</span></li>
-          <li><span class="x">✕</span><span>Não é curso de <b>After Effects</b> nem projeto editável de editor</span></li>
+          <li><span class="ok">✓</span><span>Você <b>não precisa pagar</b> Claude Code, ChatGPT Pro, Higgsfield nem crédito de IA — as referências são aceitas em qualquer IA</span></li>
+          <li><span class="x">✕</span><span>Não é curso de <b>edição de vídeo</b> — são modelos prontos pra você trocar e postar</span></li>
           <li><span class="x">✕</span><span>Não prometemos <b>renda nem vendas</b> — entregamos a ferramenta pronta</span></li>
-          <li><span class="x">✕</span><span>Os motions são <b>pra você adaptar</b> com sua marca, não pra revender a biblioteca</span></li>
+          <li><span class="x">✕</span><span>Os modelos são <b>pra você adaptar</b> pro seu negócio, não pra revender a biblioteca</span></li>
         </ul>
       </div>
     </div>
@@ -670,7 +721,7 @@ footer p{max-width:680px;margin:8px auto 0}
   <div class="wrap">
     <div class="author">
       <div class="author-photo">
-        <img data-asset="ramon-bomfim.jpg" width="960" height="960" alt="Ramon Bomfim, especialista em desenvolvimento de sites e edição de vídeos com IA, sentado à mesa com um notebook" loading="eager" fetchpriority="high" decoding="sync">
+        <img src="asset-7.jpg" width="960" height="960" alt="Ramon Bomfim, especialista em desenvolvimento de sites e edição de vídeos com IA, sentado à mesa com um notebook" loading="eager" fetchpriority="high" decoding="sync">
         <span class="author-badge">@perfilirresistivel</span>
       </div>
       <div>
@@ -678,7 +729,7 @@ footer p{max-width:680px;margin:8px auto 0}
         <h2>Ramon Bomfim</h2>
         <p class="author-role">Especialista em desenvolvimento de sites<br>e edição de vídeos com IA</p>
         <blockquote><span class="q">“</span>Desenvolvo meus criativos de anúncio com <em>Motions</em> e me traz resultados incríveis, inclusive <em>premiações</em>.<span class="q">”</span></blockquote>
-        <p class="sig">É esse mesmo padrão de motion — cena desenhada, foto real, narração e chamada pra ação — que você recebe pronto na biblioteca, organizado por nicho pra adaptar com a sua marca.</p>
+        <p class="sig">É esse mesmo padrão de vídeo — imagem bonita, narração e chamada pro cliente — que você recebe pronto na biblioteca, separado por tipo de negócio pra você só trocar pelo seu.</p>
         <div class="author-chips">
           <span class="chip">Sites com <b>IA</b></span>
           <span class="chip">Edição de vídeos com <b>IA</b></span>
@@ -698,21 +749,23 @@ footer p{max-width:680px;margin:8px auto 0}
     </div>
     <div class="faq">
       <details><summary>O que eu recebo por R$ 27?<span class="plus">+</span></summary>
-        <p>Acesso à área de membros do Motion Irresistível com <b>mais de 200 motions verticais e horizontais</b>, organizados em 10 nichos, cada um com <b>narração humanizada</b> e personalização com a sua marca, mais o tutorial passo a passo. Pagamento único, sem mensalidade.</p></details>
-      <details><summary>Preciso saber programar ou usar After Effects?<span class="plus">+</span></summary>
-        <p>Não. Essa é exatamente a proposta: você <b>escolhe o motion pronto</b>, troca a marca, o texto e a oferta, e gera seu vídeo seguindo o tutorial. Sem código, sem software de edição profissional e sem plataforma de IA.</p></details>
+        <p>Acesso à área de membros do Motion Irresistível com <b>mais de 200 modelos de vídeo prontos</b>, separados em 10 tipos de negócio, cada um com <b>narração incluída</b>, mais o passo a passo bem simples. E todo mês entram modelos novos, <b>sem você pagar nem mais 1 centavo</b>. Pagamento único, sem mensalidade.</p></details>
+      <details><summary>Não entendo nada de IA nem de edição. Consigo usar?<span class="plus">+</span></summary>
+        <p>Consegue — foi feito pra você. Você <b>escolhe o modelo pronto</b>, troca pelo nome e pelas fotos do seu negócio e segue o passo a passo. Em <b>poucos minutos</b> seu vídeo está pronto pra postar. Sem programa complicado e sem contratar editor.</p></details>
+      <details><summary>Preciso pagar Claude Code, ChatGPT Pro ou Higgsfield?<span class="plus">+</span></summary>
+        <p>Não. As <b>referências do Motion Irresistível são aceitas em qualquer IA</b>, mas você <b>não precisa pagar assinatura cara nem gastar com crédito de IA</b> pra editar seus vídeos.</p></details>
       <details><summary>Como funciona a narração?<span class="plus">+</span></summary>
-        <p>Todos os motions já vêm com <b>narração humanizada</b> — voz natural, no ritmo do vídeo, explicando a oferta e chamando pra ação. Você não precisa gravar sua voz nem contratar locutor.</p></details>
-      <details><summary>Quais nichos estão dentro?<span class="plus">+</span></summary>
-        <p><b>Hamburgueria, pizzaria, salão de beleza, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores/Reels</b> — nos formatos vertical 9:16 e horizontal 16:9.</p></details>
+        <p>Todos os modelos já vêm com <b>narração pronta</b> — voz natural, no ritmo do vídeo, explicando sua oferta e chamando o cliente. Você não precisa gravar sua voz nem contratar locutor.</p></details>
+      <details><summary>Quais tipos de negócio estão dentro?<span class="plus">+</span></summary>
+        <p><b>Hamburgueria, pizzaria, salão de beleza, nail design, historinhas, religiosos, empresarial, produto, VSL e influenciadores/Reels</b> — em formato de celular, pra Reels e Stories, e formato deitado, pra YouTube e propaganda.</p></details>
       <details><summary>Posso usar pros meus clientes?<span class="plus">+</span></summary>
-        <p>Sim. Você pode gerar motions adaptados com a marca dos seus clientes e entregar como parte do seu serviço. O que não pode é <b>revender ou redistribuir a biblioteca</b> de motions.</p></details>
-      <details><summary>Preciso pagar alguma plataforma de IA?<span class="plus">+</span></summary>
-        <p>Não. <b>Sem Claude, sem ChatGPT, sem Higgsfield</b> — você gera seus vídeos com os nossos motions, direto da biblioteca, sem assinatura de IA nenhuma.</p></details>
+        <p>Sim. Se você trabalha com redes sociais, pode fazer os vídeos adaptados pros seus clientes e entregar como parte do seu serviço — <b>sem depender de editor</b>. O que não pode é <b>revender ou redistribuir a biblioteca</b> de modelos.</p></details>
+      <details><summary>Serve pra Reels, Stories e anúncios?<span class="plus">+</span></summary>
+        <p>Serve. Os modelos foram feitos pra <b>Reels, Stories, propagandas e anúncios profissionais</b> — o formato certo pra cada lugar onde você divulga.</p></details>
       <details><summary>E se não servir pra mim?<span class="plus">+</span></summary>
         <p>Você tem <b>7 dias de garantia incondicional</b>. Entra, assiste, testa — se não fizer sentido, pede o reembolso dentro do prazo e devolvemos 100% do valor.</p></details>
       <details><summary>Como recebo o acesso?<span class="plus">+</span></summary>
-        <p>Logo após a confirmação do pagamento, você recebe o acesso à <b>área de membros</b> e já pode escolher o primeiro motion do seu nicho.</p></details>
+        <p>Logo após a confirmação do pagamento, você recebe o acesso à <b>área de membros</b> e já pode escolher o primeiro modelo do seu tipo de negócio.</p></details>
     </div>
   </div>
 </section>
@@ -721,9 +774,9 @@ footer p{max-width:680px;margin:8px auto 0}
 <section class="final">
   <div class="wrap">
     <span class="eyebrow"><i></i>Motion Irresistível</span>
-    <h2>Seu próximo vídeo pode ser o que <span class="lime">para o dedo</span> do seu cliente.</h2>
-    <p class="sub" style="margin:0 auto 30px">+200 motions prontos por nicho, com narração humanizada e sem pagar plataforma de IA, por um pagamento único de R$ 27 — e 7 dias pra testar sem risco.</p>
-    <a class="cta buy" href="https://pay.cakto.com.br/33yajki_1551045">QUERO OS +200 MOTIONS POR R$ 27 →</a>
+    <h2>Seu próximo vídeo profissional pode ficar pronto <span class="lime">em poucos minutos.</span></h2>
+    <p class="sub" style="margin:0 auto 30px">+200 modelos prontos, com narração incluída, sem pagar IA e sem contratar editor — por um pagamento único de R$ 27, sem mensalidade e com 7 dias pra testar sem risco.</p>
+    <a class="cta buy" href="#oferta">QUERO OS +200 MOTIONS POR R$ 27 →</a>
     <div class="micro"><span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡 7 dias de garantia</span></div>
   </div>
 </section>
@@ -742,26 +795,18 @@ footer p{max-width:680px;margin:8px auto 0}
 <div class="sticky" id="sticky">
   <div class="sticky-in">
     <div class="p">R$ 27<small>+200 motions · pagamento único</small></div>
-    <a class="cta buy" href="https://pay.cakto.com.br/33yajki_1551045">QUERO ACESSO →</a>
+    <a class="cta buy" href="#oferta">QUERO ACESSO →</a>
   </div>
 </div>
+<div class="toast" id="toast">Página pronta — falta só conectar o link de checkout de R$ 27 nos botões.</div>
 
-<script>window.ASSETS = {};</script>
-<script src="assets-apresentacao.js"></script>
-<script src="assets-burger.js"></script>
-<script src="assets-pizza.js"></script>
-<script src="assets-nichos.js"></script>
-<script>
-document.querySelectorAll("[data-asset]").forEach(function(el){ el.src = ASSETS[el.getAttribute("data-asset")]; });
-document.querySelectorAll("[data-poster]").forEach(function(el){ el.poster = ASSETS[el.getAttribute("data-poster")]; });
-</script>
 <script>
 /* ════════════════════════════════════════════════════════════════
    COLE AQUI O LINK DO CHECKOUT (R$ 27) quando estiver criado.
    Ex.: var CHECKOUT_URL = "https://pay.cakto.com.br/xxxx";
    Enquanto estiver vazio, os botões levam pra seção da oferta.
    ════════════════════════════════════════════════════════════════ */
-var CHECKOUT_URL = "https://pay.cakto.com.br/33yajki_1551045";
+var CHECKOUT_URL = "";
 
 document.querySelectorAll(".buy").forEach(function(b){
   b.addEventListener("click", function(e){
@@ -816,6 +861,23 @@ document.querySelectorAll(".buy").forEach(function(b){
   });
 })();
 
+/* loop da área de membros: mudo, sem controles, pausa fora da tela */
+(function(){
+  var tour = document.getElementById("tourVideo");
+  if (!tour) return;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced) { tour.removeAttribute("autoplay"); tour.pause(); return; }
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(e){
+      if (!e[0].isIntersecting) tour.pause();
+      else tour.play().catch(function(){});
+    }, {threshold:.2}).observe(tour);
+  }
+  document.addEventListener("visibilitychange", function(){
+    if (document.hidden) tour.pause();
+  });
+})();
+
 /* animações só rodam com o bloco na tela (celular agradece) */
 if ("IntersectionObserver" in window){
   var pauseIO = new IntersectionObserver(function(entries){
@@ -848,35 +910,35 @@ document.getElementById("niches").innerHTML = nichos.map(function(n){
 
 /* demonstração interativa por nicho */
 var DEMO = [
-  {tab:"🍔 Hamburgueria", video:ASSETS["motion-burger.mp4"], poster:ASSETS["motion-burger-poster.jpg"], rec:"MOTION · HAMBURGUERIA · 0:40",
+  {tab:"🍔 Hamburgueria", video:"asset-15.mp4", poster:"asset-8.jpg", rec:"MOTION · HAMBURGUERIA · 0:40",
    label:"Vídeo de motion de hamburgueria em vídeo real: carne na grelha com chama, brasa e fumaça, queijo derretendo e o burger herói, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp.", tag:"Só hoje",
    big:'O smash mais<br><em>pedido da cidade</em>', small:"Peça agora e receba quentinho em casa",
    title:"Hamburgueria que dá fome em 3 segundos",
    float:"Combo do dia<small>Peça pelo WhatsApp</small>",
    desc:"Motions de oferta, combo do dia, delivery e lançamento — com vídeo real do produto, texto grande que para o dedo e chamada direta pro pedido.",
    script:"Narração natural em português apresentando o produto cena a cena — gancho, desejo, oferta e chamada pra pedir pelo WhatsApp, já sincronizada com o vídeo."},
-  {tab:"🍕 Pizzaria", video:ASSETS["motion-pizza.mp4"], poster:ASSETS["motion-pizza-poster.jpg"], rec:"MOTION · PIZZARIA · 0:40",
+  {tab:"🍕 Pizzaria", video:"asset-17.mp4", poster:"asset-9.jpg", rec:"MOTION · PIZZARIA · 0:40",
    label:"Vídeo de motion de pizzaria em vídeo real: o queijo puxando, a massa nas mãos e a pizza assando no forno de tijolo, com narração natural em português do Brasil e chamada para pedir pelo WhatsApp.", tag:"Forno a lenha",
    big:'Pizza saindo<br><em>do forno agora</em>', small:"Delivery aberto até às 23h",
    title:"Pizzaria com cheiro de forno na tela",
    float:"Delivery aberto<small>Até às 23h · peça já</small>",
    desc:"Queijo puxando, chama do forno e promoção da noite, em vídeo real: motions feitos pra transformar vontade em pedido no WhatsApp.",
    script:"Narração natural em português apresentando a pizza cena a cena — gancho, desejo, oferta e chamada pra pedir pelo WhatsApp, já sincronizada com o vídeo."},
-  {tab:"💅 Nail design", video:ASSETS["motion-nail.mp4"], poster:ASSETS["motion-nail-poster.jpg"], rec:"MOTION · NAIL DESIGN · 0:12",
+  {tab:"💅 Nail design", video:"asset-18.mp4", poster:"asset-10.jpg", rec:"MOTION · NAIL DESIGN · 0:12",
    label:"Vídeo de motion de nail design: unhas de gel vermelhas em macro e a aplicação no salão, com narração em português do Brasil.", tag:"Agenda aberta",
    big:'Unha de gel<br>que <em>dura 21 dias</em>', small:"Chama no WhatsApp e garante seu horário",
    title:"Nail design com agenda sempre cheia",
    float:"Agenda da semana<small>Horários abertos</small>",
    desc:"Motions de alongamento, esmaltação em gel e abertura de agenda — estética premium que valoriza seu trabalho e chama pro agendamento.",
    script:"“Unha de gel impecável por até 21 dias, sem descascar e sem perder o brilho. A agenda da semana tá aberta — garante seu horário no WhatsApp!”"},
-  {tab:"💈 Salão & barbearia", video:ASSETS["motion-barber.mp4"], poster:ASSETS["motion-barber-poster.jpg"], rec:"MOTION · SALÃO & BARBEARIA · 0:11",
+  {tab:"💈 Salão & barbearia", video:"asset-19.mp4", poster:"asset-11.jpg", rec:"MOTION · SALÃO & BARBEARIA · 0:11",
    label:"Vídeo de motion de salão e barbearia: o barbeiro cortando o cabelo e alinhando a barba na navalha, com narração em português do Brasil.", tag:"Horários da semana",
    big:'Seu visual novo<br><em>começa aqui</em>', small:"Agende pelo link da bio",
    title:"Salão e barbearia com presença de marca grande",
    float:"Agende seu horário<small>Pelo link da bio</small>",
    desc:"Transformação, antes e depois, agenda da semana e pacotes: motions com cara de campanha profissional pro seu salão ou barbearia.",
    script:"“Seu visual novo começa aqui: corte na régua, barba alinhada e acabamento de respeito. Agende seu horário pelo link da bio!”"},
-  {tab:"🎬 VSL & produto", video:ASSETS["motion-vsl.mp4"], poster:ASSETS["motion-vsl-poster.jpg"], rec:"MOTION · VSL / PRODUTO · 0:11",
+  {tab:"🎬 VSL & produto", video:"asset-20.mp4", poster:"asset-12.jpg", rec:"MOTION · VSL / PRODUTO · 0:11",
    label:"Vídeo de motion de VSL e produto: celular em estúdio escuro, luz dramática e chamada para garantir, com narração em português do Brasil.", tag:"Oferta especial",
    big:'Você precisa<br><em>ver isso</em>', small:"Toque e garanta o seu",
    title:"VSL e produto com narração que vende",
@@ -964,5 +1026,5 @@ window.addEventListener("scroll", function(){
   sticky.classList.toggle("show", window.scrollY > window.innerHeight * 0.85);
 }, {passive:true});
 </script>
-</body>
+<script src="asset-1.js"></script><script src="asset-2.js"></script><script src="asset-3.js"></script><script src="asset-4.js"></script><script src="asset-5.js"></script><script src="asset-6.js"></script><script src="asset-7.js"></script><script src="asset-8.js"></script><script src="asset-9.js"></script><script src="asset-10.js"></script><script src="asset-11.js"></script><script src="asset-12.js"></script><script src="asset-13.js"></script><script src="asset-14-1.js"></script><script src="asset-14-2.js"></script><script src="asset-14-3.js"></script><script src="asset-14-4.js"></script><script src="asset-15-1.js"></script><script src="asset-15-2.js"></script><script src="asset-15-3.js"></script><script src="asset-15-4.js"></script><script src="asset-15-5.js"></script><script src="asset-17-1.js"></script><script src="asset-17-2.js"></script><script src="asset-17-3.js"></script><script src="asset-17-4.js"></script><script src="asset-18.js"></script><script src="asset-19.js"></script><script src="asset-20.js"></script><script>document.querySelectorAll('[src^="asset-"],[poster^="asset-"]').forEach(e=>{const s=e.getAttribute('src');if(s&&window.__A[s])e.src=window.__A[s];const p=e.getAttribute('poster');if(p&&window.__A[p])e.poster=window.__A[p];});</script></body>
 </html>
