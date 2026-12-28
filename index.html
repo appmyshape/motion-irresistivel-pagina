@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>Motion Irresistível — +300 motions prontos por nicho por R$ 47</title>
-<meta name="description" content="Mais de 300 motions prontos por nicho, 100% editáveis e com narração humanizada. Você entra, copia e gera seu vídeo com suas informações — sem Claude Code, sem After Effects, sem ChatGPT Pro, sem Higgsfield e sem pagar editor. Pagamento único de R$ 47.">
+<meta name="description" content="Gere vídeos profissionais em poucos minutos: mais de 300 motions prontos por nicho, 100% editáveis e com narração humanizada. Você entra, copia e gera seu vídeo com suas informações — sem Claude Code, sem After Effects, sem ChatGPT Pro, sem Higgsfield e sem pagar editor. Pagamento único de R$ 47.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Anton&family=Fraunces:opsz,wght@9..144,900&family=Italiana&family=Bebas+Neue&family=Archivo:wdth,wght@62..125,700;62..125,800&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
@@ -150,6 +150,15 @@ h2{font-size:clamp(30px,4.6vw,50px);font-weight:800;margin:20px 0 14px}
 .paused,.paused *{animation-play-state:paused!important}
 
 .pain,.item,.step,.vs-col,.card,details,.niche,.spec div{box-shadow:0 10px 30px rgba(50,70,25,.07)}
+/* loop da área de membros */
+.membros-sec{padding:72px 0 8px;text-align:center}
+.membros-phone{width:min(330px,84vw);margin:38px auto 0;border-radius:38px;padding:10px;background:linear-gradient(160deg,#2a2a31,#0c0c0f);border:1px solid rgba(20,32,10,.25);box-shadow:0 44px 90px rgba(30,45,15,.28);position:relative}
+.membros-phone video{width:100%;aspect-ratio:1/2;object-fit:cover;border-radius:30px;display:block;background:#000}
+.membros-badge{position:absolute;top:24px;left:50%;transform:translateX(-50%);z-index:3;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.14em;background:rgba(0,0,0,.68);color:#fff;padding:6px 12px;border-radius:99px;white-space:nowrap}
+.membros-badge b{color:#c6f13f}
+.membros-steps{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:26px}
+.membros-steps span{font-size:13.5px;font-weight:800;color:#243012;background:#f0f5e4;border:1px solid var(--line);padding:9px 16px;border-radius:999px}
+.membros-steps b{color:var(--lime)}
 /* marquee */
 .marquee{margin-top:64px;border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:15px 0;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
@@ -356,7 +365,7 @@ footer p{max-width:680px;margin:8px auto 0}
       <span>Motion Irresistível<small>by Perfil Irresistível</small></span>
     </div>
 
-    <h1>Vídeo profissional em <span class="hl">poucos minutos</span> — sem pagar IA, sem contratar editor</h1>
+    <h1>Gere <span class="hl">vídeos profissionais</span> em poucos minutos — sem pagar IA, sem contratar editor</h1>
     <div class="sem-strip" aria-label="Sem Claude Code, sem After Effects, sem ChatGPT Pro, sem Higgsfield e sem pagar editor">
       <span class="sem"><i>✕</i> Sem Claude Code</span>
       <span class="sem"><i>✕</i> Sem After Effects</span>
@@ -365,7 +374,7 @@ footer p{max-width:680px;margin:8px auto 0}
       <span class="sem"><i>✕</i> Sem pagar editor</span>
       <span class="sem wide"><i>✓</i> Qualquer IA, sem gastar com crédito</span>
     </div>
-    <p class="lead" style="margin-top:26px">Seu concorrente posta vídeo com cara de comercial e você paga editor, espera e ainda sai amador? Aqui a solução é absurda de fácil: mais de <b>300 motions prontos</b> e <b>100% editáveis</b>, verticais e horizontais, organizados <b>por nicho</b> e com <b>narração humanizada</b>. Aqui no Motion Irresistível, <b>você entra, copia e gera o seu vídeo do seu jeito, com as suas informações</b> — pro dono de negócio, pro social media e pro iniciante, sem saber programar.</p>
+    <p class="lead" style="margin-top:26px">Pra você que tem <b>negócio local</b>, atende clientes como <b>social media</b> ou está <b>começando</b>: gere vídeos com cara de comercial sem pagar editor, esperar dias ou travar em programa difícil. São mais de <b>300 motions prontos</b> e <b>100% editáveis</b>, verticais e horizontais, organizados <b>por nicho</b> e com <b>narração humanizada</b>. Aqui no Motion Irresistível, <b>você entra, copia e gera o seu vídeo do seu jeito, com as suas informações</b> — sem saber programar.</p>
 
 
     <div class="chips">
@@ -449,6 +458,20 @@ footer p{max-width:680px;margin:8px auto 0}
       <h3>É exatamente pra quem ficou de fora que o <span class="lime">Motion Irresistível</span> foi feito.</h3>
       <p>Não é uma pasta de referências pra programador. É uma biblioteca de motions prontos pro dono do negócio, pro social media e pro iniciante — <b>sem Claude Code, sem After Effects, sem ChatGPT Pro, sem Higgsfield e sem pagar editor</b> e com o caminho mastigado da escolha até a publicação.</p>
     </div>
+  </div>
+</section>
+
+<!-- ══════════ ÁREA DE MEMBROS (LOOP) ══════════ -->
+<section class="membros-sec">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>Por dentro da área de membros</span>
+    <h2>Você entra, escolhe<br>e <span class="lime">copia o prompt.</span></h2>
+    <p class="sub" style="margin:0 auto">Olha como é por dentro: rolando a biblioteca, abrindo um motion e o prompt aparecendo pra copiar. Sem programa difícil, sem editor.</p>
+    <div class="membros-phone">
+      <div class="membros-badge"><b>▶</b> ÁREA DE MEMBROS · AO VIVO</div>
+      <video id="membrosVideo" data-asset="membros-loop.mp4" data-poster="membros-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo em loop da área de membros do Motion Irresistível: rolando a biblioteca de motions, clicando em um motion e o prompt aparecendo para copiar."></video>
+    </div>
+    <div class="membros-steps"><span><b>1</b> · entra na biblioteca</span><span><b>2</b> · escolhe o motion</span><span><b>3</b> · copia o prompt</span><span><b>4</b> · gera seu vídeo</span></div>
   </div>
 </section>
 
@@ -964,6 +987,22 @@ function selectDemo(i){
     el.classList.remove("fadein"); void el.offsetWidth; el.classList.add("fadein");
   });
 }
+
+/* loop da área de membros: carrega só quando chega perto da tela */
+(function(){
+  var v=document.getElementById("membrosVideo"); if(!v) return;
+  var loaded=false;
+  function load(){
+    if(loaded) return; loaded=true;
+    loadAsset("assets-membros.js",function(){ applyAssets(); var p=v.play(); if(p&&p.catch)p.catch(function(){}); });
+  }
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(e){
+      if(e[0].isIntersecting){ load(); var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+      else v.pause();
+    },{rootMargin:"600px 0px",threshold:.05}).observe(v);
+  } else load();
+})();
 
 /* barra fixa aparece depois do hero */
 var sticky = document.getElementById("sticky");
